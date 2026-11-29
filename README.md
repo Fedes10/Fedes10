@@ -21,7 +21,7 @@
 
 - 💼 **Desarrollador full stack y director de proyectos en CleverByte Consulting**, en Córdoba, desde febrero de 2026.
 - 🎓 Terminando el **Grado Superior en DAM** (2.º curso) por las tardes, en CES Lope de Vega. Ya tengo **ASIR** y **SMR**.
-- 🚀 **Apps, webs y servidores para clientes**: la app de la peregrinación a Guadalupe 2026, la del Organismo Mundial de Cursillos de Cristiandad y la web de la Asociación Génesis.
+- 🚀 **Apps, webs y servidores para clientes**: la app de la peregrinación a Guadalupe 2026, la del Coro Joven Esperanza, la app y la web del Encuentro Mundial Sevilla 2027 del Organismo Mundial de Cursillos de Cristiandad y la web de la Asociación Génesis.
 
 ## 🛠️ Con qué trabajo
 
@@ -40,6 +40,8 @@
 |---|---|---|
 | **Faiten** | Una capa de inteligencia personal para el móvil (Flutter, PostgreSQL, Docker) | [faiten.fedes10.com](https://faiten.fedes10.com) |
 | **App de Guadalupe** | La app de la peregrinación a Guadalupe 2026, en el móvil y en la web (Flutter, FastAPI) | — |
+| **Coro Joven Esperanza** | La web y la app del coro de una parroquia: canciones, acordes y audios (Flutter PWA, FastAPI) | [coro.parroquiaesperanza.es](https://coro.parroquiaesperanza.es) |
+| **Encuentro Mundial Sevilla 2027** | La web oficial y bilingüe del encuentro, con área privada para editarla (Python, FastAPI) | [sevilla2027.omcc-cursillos.org](https://sevilla2027.omcc-cursillos.org) |
 | **Asociación Génesis** | Web en WordPress hecha a medida, en servidor propio | [genesis.fedes10.com](https://genesis.fedes10.com) |
 | **El Regreso** | Servidor de Minecraft con mods, web de estado y lanzador propio | [mc.fedes10.com](https://mc.fedes10.com) |
 | **fedes10.com** | Este repositorio: mi web, en español y en inglés | [fedes10.com](https://fedes10.com) |
