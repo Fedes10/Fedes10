@@ -2112,6 +2112,7 @@ ul {
 }
 
 .proj-card {
+  position: relative;
   display: flex;
   flex-direction: column;
   background: var(--bg-surface1);
@@ -2335,6 +2336,27 @@ ul {
 a.proj-link:hover {
   background: var(--blue-accent);
   color: #fff
+}
+
+/* La tarjeta ENTERA lleva al proyecto: el enlace del botón se estira por encima de ella. Sigue habiendo
+   un solo enlace (teclado, lectores de pantalla y contador de usos, igual que antes). El z-index, por
+   encima de las chapas (.proj-badges, 1). Las de «Código privado» no tienen enlace: ni se pulsan ni se levantan. */
+a.proj-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2
+}
+
+.proj-card:has(a.proj-link):hover a.proj-link {
+  background: var(--blue-accent);
+  color: #fff
+}
+
+.proj-card:not(:has(a.proj-link)):hover {
+  border-color: var(--border);
+  box-shadow: none;
+  transform: none
 }
 
 .proj-link-off {

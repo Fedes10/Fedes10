@@ -86,7 +86,7 @@ SEGURIDAD:
         "about": {
           "@id": "https://fedes10.com/#fede"
         },
-        "dateModified": "2026-11-09T00:00:00+00:00"
+        "dateModified": "2026-12-19T00:00:00+00:00"
       },
       {
         "@type": "Person",
@@ -363,7 +363,7 @@ SEGURIDAD:
   <!-- Letras propias (sin pedir nada a Google): Manrope para todo y JetBrains Mono para los detalles -->
   <link rel="preload" href="../Fuentes/Manrope-Variable.woff" as="font" type="font/woff" crossorigin />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <link rel="stylesheet" href="../estilos.css?v=54880c7207" />
+  <link rel="stylesheet" href="../estilos.css?v=f8b1cc3816" />
 </head>
 
 <body>
@@ -386,8 +386,8 @@ SEGURIDAD:
     <!-- data-section → la sección activa en script.js · data-i18n → su texto en idiomas.json -->
     <ul class="nav-links" id="navLinks">
       <li><a href="#hero" data-section="hero"><span class="nav-num">00</span><span data-i18n="nav-inicio-link">Home</span></a></li>
-      <li><a href="#servicios" data-section="servicios"><span class="nav-num">01</span><span data-i18n="nav-servicios">Services</span></a></li>
-      <li><a href="#proyectos" data-section="proyectos"><span class="nav-num">02</span><span data-i18n="nav-proyectos">Projects</span></a></li>
+      <li><a href="#proyectos" data-section="proyectos"><span class="nav-num">01</span><span data-i18n="nav-proyectos">Projects</span></a></li>
+      <li><a href="#servicios" data-section="servicios"><span class="nav-num">02</span><span data-i18n="nav-servicios">Services</span></a></li>
       <li><a href="#como-trabajo" data-section="como-trabajo"><span class="nav-num">03</span><span data-i18n="nav-como-trabajo">How I work</span></a></li>
       <li><a href="#sobre-mi" data-section="sobre-mi"><span class="nav-num">04</span><span data-i18n="nav-sobre-mi">About</span></a></li>
       <li><a href="#experiencia" data-section="experiencia"><span class="nav-num">05</span><span data-i18n="nav-experiencia">Experience</span></a></li>
@@ -484,13 +484,13 @@ SEGURIDAD:
         <div class="comp-col comp-otros reveal-left">
           <h3><i class="fas fa-bolt" aria-hidden="true"></i><span data-i18n="comp-otros-t">Rushed out with AI</span></h3>
           <ul>
-            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o1">Looks good, fragile inside</span></li>
+            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o1">Looks good, but the code is neither reviewed nor tested</span></li>
             <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o2">Passwords and keys inside the code</span></li>
-            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o3">Password logins and open ports on the server</span></li>
-            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o4">Everything installed by hand, nothing isolated</span></li>
-            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o5">No backups, or backups nobody has checked</span></li>
-            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o6">Changes made straight on the live site</span></li>
-            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o7">Nobody really knows how it's built</span></li>
+            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o3">Password logins to the server and ports exposed to the internet</span></li>
+            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o4">Services not isolated and running with admin rights</span></li>
+            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o5">No backups, or backups never tested to see if they restore</span></li>
+            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o6">Changes made straight on the live site, with no way back</span></li>
+            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o7">No documentation of how it's built</span></li>
           </ul>
         </div>
         <div class="comp-col comp-yo reveal-right">
@@ -530,65 +530,11 @@ SEGURIDAD:
   </section>
 
 
-  <!-- ========== 01 · SERVICIOS ========== -->
-  <section class="section" id="servicios">
+  <!-- ========== 01 · PROYECTOS ========== -->
+  <section class="section" id="proyectos">
     <div class="container">
       <div class="section-header reveal-up">
         <div class="section-num" aria-hidden="true">01</div>
-        <span class="section-label" data-i18n="s04-label">Services</span>
-        <h2 class="section-title" data-i18n="s04-title">What I can do for you</h2>
-        <p class="section-intro" data-i18n="serv-intro">Cross-platform app development, websites and servers for businesses, associations and individuals, in Córdoba and remotely. A fixed, written quote with no surprises.</p>
-      </div>
-
-      <div class="serv-grid">
-        <article class="serv-card reveal-up">
-          <div class="serv-icono"><i class="fas fa-mobile-screen-button" aria-hidden="true"></i></div>
-          <h3 data-i18n="serv1-t">Cross-platform apps</h3>
-          <p data-i18n="serv1-d">An app for your business, association or event, on Android, the web and Windows from a single codebase (Flutter). It also installs on iPhone as a web app, and comes with a panel so you can publish yourself.</p>
-          <p class="serv-precio" data-i18n-html="serv1-precio">From €0 to about €1,200, depending on the project</p>
-        </article>
-        <article class="serv-card reveal-up delay-1">
-          <div class="serv-icono"><i class="fas fa-globe" aria-hidden="true"></i></div>
-          <h3 data-i18n="serv2-t">Professional websites</h3>
-          <p data-i18n="serv2-d">Fast, mobile-friendly websites, in one or more languages and ready for Google. From a one-page site to a full WordPress you manage yourself.</p>
-          <p class="serv-precio" data-i18n-html="serv2-precio">From €0 to about €200 for a simple site of up to 5 pages</p>
-        </article>
-        <article class="serv-card reveal-up delay-2">
-          <div class="serv-icono"><i class="fas fa-server" aria-hidden="true"></i></div>
-          <h3 data-i18n="serv3-t">Servers &amp; hosting</h3>
-          <p data-i18n="serv3-d">Your own server (VPS) with Docker and Cloudflare, with no open ports, encrypted backups, and your domain and email properly set up.</p>
-          <p class="serv-precio" data-i18n-html="serv3-precio">From €0 to about €50 to set it up and secure it. Server rental is separate, from about €9 a month.</p>
-        </article>
-        <article class="serv-card reveal-up">
-          <div class="serv-icono"><i class="fas fa-right-left" aria-hidden="true"></i></div>
-          <h3 data-i18n="serv4-t">Migrations</h3>
-          <p data-i18n="serv4-d">I move your website or blog (WordPress, Blogger…) to your own hosting without losing posts, photos or search rankings.</p>
-          <p class="serv-precio" data-i18n-html="serv4-precio">From €0 to about €100, depending on the project</p>
-        </article>
-        <article class="serv-card reveal-up delay-1">
-          <div class="serv-icono"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
-          <h3 data-i18n="serv5-t">Security &amp; maintenance</h3>
-          <p data-i18n="serv5-d">I review and protect what you already have with updates, security headers, backups that can actually be restored, and alerts if something goes down.</p>
-          <p class="serv-precio" data-i18n-html="serv5-precio">From €0 to about €20, depending on the project</p>
-        </article>
-        <article class="serv-card reveal-up delay-2">
-          <div class="serv-icono"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i></div>
-          <h3 data-i18n="serv6-t">Tech support</h3>
-          <p data-i18n="serv6-d">Computers, networks and incidents, on-site in Córdoba or remotely. Installation, repair, tune-ups and advice.</p>
-          <p class="serv-precio" data-i18n-html="serv6-precio">From €0 to about €20, depending on the project</p>
-        </article>
-      </div>
-      <p class="serv-nota reveal-up" data-i18n="serv-nota">These prices are approximate: every project is different, and some come out lower and some higher. Every project gets a fixed quote in writing, with what's included and the timeline, and no strings attached.</p>
-
-    </div>
-  </section>
-
-
-  <!-- ========== 02 · PROYECTOS ========== -->
-  <section class="section section-alt" id="proyectos">
-    <div class="container">
-      <div class="section-header reveal-up">
-        <div class="section-num" aria-hidden="true">02</div>
         <span class="section-label" data-i18n="s03-label">Projects</span>
         <h2 class="section-title" data-i18n="s03-title">Real work, live</h2>
         <p class="section-intro" data-i18n="proj-intro">Real projects: for clients, at work and on my own. Most of them are live, so you can open them.</p>
@@ -859,6 +805,60 @@ SEGURIDAD:
           <div class="imgss-dots" id="dotsProjects"></div>
         </div>
       </div>
+
+    </div>
+  </section>
+
+
+  <!-- ========== 02 · SERVICIOS ========== -->
+  <section class="section section-alt" id="servicios">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-num" aria-hidden="true">02</div>
+        <span class="section-label" data-i18n="s04-label">Services</span>
+        <h2 class="section-title" data-i18n="s04-title">What I can do for you</h2>
+        <p class="section-intro" data-i18n="serv-intro">Cross-platform app development, websites and servers for businesses, associations and individuals, in Córdoba and remotely. A fixed, written quote with no surprises.</p>
+      </div>
+
+      <div class="serv-grid">
+        <article class="serv-card reveal-up">
+          <div class="serv-icono"><i class="fas fa-mobile-screen-button" aria-hidden="true"></i></div>
+          <h3 data-i18n="serv1-t">Cross-platform apps</h3>
+          <p data-i18n="serv1-d">An app for your business, association or event, on Android, the web and Windows from a single codebase (Flutter). It also installs on iPhone as a web app, and comes with a panel so you can publish yourself.</p>
+          <p class="serv-precio" data-i18n-html="serv1-precio">From €0 to about €1,200, depending on the project</p>
+        </article>
+        <article class="serv-card reveal-up delay-1">
+          <div class="serv-icono"><i class="fas fa-globe" aria-hidden="true"></i></div>
+          <h3 data-i18n="serv2-t">Professional websites</h3>
+          <p data-i18n="serv2-d">Fast, mobile-friendly websites, in one or more languages and ready for Google. From a one-page site to a full WordPress you manage yourself.</p>
+          <p class="serv-precio" data-i18n-html="serv2-precio">From €0 to about €200 for a simple site of up to 5 pages</p>
+        </article>
+        <article class="serv-card reveal-up delay-2">
+          <div class="serv-icono"><i class="fas fa-server" aria-hidden="true"></i></div>
+          <h3 data-i18n="serv3-t">Servers &amp; hosting</h3>
+          <p data-i18n="serv3-d">Your own server (VPS) with Docker and Cloudflare, with no open ports, encrypted backups, and your domain and email properly set up.</p>
+          <p class="serv-precio" data-i18n-html="serv3-precio">From €0 to about €50 to set it up and secure it. Server rental is separate, from about €9 a month.</p>
+        </article>
+        <article class="serv-card reveal-up">
+          <div class="serv-icono"><i class="fas fa-right-left" aria-hidden="true"></i></div>
+          <h3 data-i18n="serv4-t">Migrations</h3>
+          <p data-i18n="serv4-d">I move your website or blog (WordPress, Blogger…) to your own hosting without losing posts, photos or search rankings.</p>
+          <p class="serv-precio" data-i18n-html="serv4-precio">From €0 to about €100, depending on the project</p>
+        </article>
+        <article class="serv-card reveal-up delay-1">
+          <div class="serv-icono"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
+          <h3 data-i18n="serv5-t">Security &amp; maintenance</h3>
+          <p data-i18n="serv5-d">I review and protect what you already have with updates, security headers, backups that can actually be restored, and alerts if something goes down.</p>
+          <p class="serv-precio" data-i18n-html="serv5-precio">From €0 to about €20, depending on the project</p>
+        </article>
+        <article class="serv-card reveal-up delay-2">
+          <div class="serv-icono"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i></div>
+          <h3 data-i18n="serv6-t">Tech support</h3>
+          <p data-i18n="serv6-d">Computers, networks and incidents, on-site in Córdoba or remotely. Installation, repair, tune-ups and advice.</p>
+          <p class="serv-precio" data-i18n-html="serv6-precio">From €0 to about €20, depending on the project</p>
+        </article>
+      </div>
+      <p class="serv-nota reveal-up" data-i18n="serv-nota">These prices are approximate: every project is different, and some come out lower and some higher. Every project gets a fixed quote in writing, with what's included and the timeline, and no strings attached.</p>
 
     </div>
   </section>
