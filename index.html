@@ -86,7 +86,7 @@ SEGURIDAD:
         "about": {
           "@id": "https://fedes10.com/#fede"
         },
-        "dateModified": "2026-11-09T00:00:00+00:00"
+        "dateModified": "2026-12-19T00:00:00+00:00"
       },
       {
         "@type": "Person",
@@ -363,7 +363,7 @@ SEGURIDAD:
   <!-- Letras propias (sin pedir nada a Google): Manrope para todo y JetBrains Mono para los detalles -->
   <link rel="preload" href="Fuentes/Manrope-Variable.woff" as="font" type="font/woff" crossorigin />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <link rel="stylesheet" href="estilos.css?v=54880c7207" />
+  <link rel="stylesheet" href="estilos.css?v=f8b1cc3816" />
 </head>
 
 <body>
@@ -386,8 +386,8 @@ SEGURIDAD:
     <!-- data-section → la sección activa en script.js · data-i18n → su texto en idiomas.json -->
     <ul class="nav-links" id="navLinks">
       <li><a href="#hero" data-section="hero"><span class="nav-num">00</span><span data-i18n="nav-inicio-link">Inicio</span></a></li>
-      <li><a href="#servicios" data-section="servicios"><span class="nav-num">01</span><span data-i18n="nav-servicios">Servicios</span></a></li>
-      <li><a href="#proyectos" data-section="proyectos"><span class="nav-num">02</span><span data-i18n="nav-proyectos">Proyectos</span></a></li>
+      <li><a href="#proyectos" data-section="proyectos"><span class="nav-num">01</span><span data-i18n="nav-proyectos">Proyectos</span></a></li>
+      <li><a href="#servicios" data-section="servicios"><span class="nav-num">02</span><span data-i18n="nav-servicios">Servicios</span></a></li>
       <li><a href="#como-trabajo" data-section="como-trabajo"><span class="nav-num">03</span><span data-i18n="nav-como-trabajo">Cómo trabajo</span></a></li>
       <li><a href="#sobre-mi" data-section="sobre-mi"><span class="nav-num">04</span><span data-i18n="nav-sobre-mi">Sobre mí</span></a></li>
       <li><a href="#experiencia" data-section="experiencia"><span class="nav-num">05</span><span data-i18n="nav-experiencia">Experiencia</span></a></li>
@@ -484,13 +484,13 @@ SEGURIDAD:
         <div class="comp-col comp-otros reveal-left">
           <h3><i class="fas fa-bolt" aria-hidden="true"></i><span data-i18n="comp-otros-t">Hecha deprisa con IA</span></h3>
           <ul>
-            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o1">Bonita por fuera y frágil por dentro</span></li>
+            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o1">Buena apariencia, pero código sin revisar ni probar</span></li>
             <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o2">Contraseñas y claves dentro del código</span></li>
-            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o3">Servidor con contraseña y puertos abiertos</span></li>
-            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o4">Todo instalado a mano y sin aislar</span></li>
-            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o5">Sin copias, o copias que nadie ha mirado</span></li>
-            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o6">Los cambios se hacen directamente en producción</span></li>
-            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o7">Nadie sabe bien cómo está montada</span></li>
+            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o3">Acceso al servidor con contraseña y puertos expuestos a internet</span></li>
+            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o4">Servicios sin aislar y con permisos de administrador</span></li>
+            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o5">Sin copias de seguridad, o sin comprobar que se pueden restaurar</span></li>
+            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o6">Cambios directos en producción, sin forma de volver atrás</span></li>
+            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o7">Sin documentación de cómo está montada</span></li>
           </ul>
         </div>
         <div class="comp-col comp-yo reveal-right">
@@ -530,65 +530,11 @@ SEGURIDAD:
   </section>
 
 
-  <!-- ========== 01 · SERVICIOS ========== -->
-  <section class="section" id="servicios">
+  <!-- ========== 01 · PROYECTOS ========== -->
+  <section class="section" id="proyectos">
     <div class="container">
       <div class="section-header reveal-up">
         <div class="section-num" aria-hidden="true">01</div>
-        <span class="section-label" data-i18n="s04-label">Servicios</span>
-        <h2 class="section-title" data-i18n="s04-title">Lo que puedo hacer por ti</h2>
-        <p class="section-intro" data-i18n="serv-intro">Desarrollo de aplicaciones multiplataforma, páginas web y servidores para negocios, asociaciones y particulares, en Córdoba y en remoto. Presupuesto cerrado y por escrito, sin sorpresas.</p>
-      </div>
-
-      <div class="serv-grid">
-        <article class="serv-card reveal-up">
-          <div class="serv-icono"><i class="fas fa-mobile-screen-button" aria-hidden="true"></i></div>
-          <h3 data-i18n="serv1-t">Apps multiplataforma</h3>
-          <p data-i18n="serv1-d">Una app para tu negocio, asociación o evento, en Android, en la web y en Windows con el mismo código (Flutter). También se instala en iPhone como app web, y lleva un panel para que publiques tú.</p>
-          <p class="serv-precio" data-i18n-html="serv1-precio">De 0 € a unos 1.200 €, según el caso</p>
-        </article>
-        <article class="serv-card reveal-up delay-1">
-          <div class="serv-icono"><i class="fas fa-globe" aria-hidden="true"></i></div>
-          <h3 data-i18n="serv2-t">Webs profesionales</h3>
-          <p data-i18n="serv2-d">Webs rápidas, adaptadas al móvil, en uno o varios idiomas y preparadas para Google. Desde una página de presentación hasta un WordPress completo que gestionas tú.</p>
-          <p class="serv-precio" data-i18n-html="serv2-precio">De 0 € a unos 200 € por una web sencilla de hasta 5 páginas</p>
-        </article>
-        <article class="serv-card reveal-up delay-2">
-          <div class="serv-icono"><i class="fas fa-server" aria-hidden="true"></i></div>
-          <h3 data-i18n="serv3-t">Servidores y alojamiento</h3>
-          <p data-i18n="serv3-d">Tu propio servidor (VPS) con Docker y Cloudflare, sin puertos abiertos, con copias de seguridad cifradas y con tu dominio y tu correo bien configurados.</p>
-          <p class="serv-precio" data-i18n-html="serv3-precio">De 0 € a unos 50 € por montarlo y protegerlo. El alquiler del servidor va aparte, desde unos 9 € al mes.</p>
-        </article>
-        <article class="serv-card reveal-up">
-          <div class="serv-icono"><i class="fas fa-right-left" aria-hidden="true"></i></div>
-          <h3 data-i18n="serv4-t">Migraciones</h3>
-          <p data-i18n="serv4-d">Paso tu web o tu blog (WordPress, Blogger…) a un alojamiento propio sin perder entradas, fotos ni posicionamiento.</p>
-          <p class="serv-precio" data-i18n-html="serv4-precio">De 0 € a unos 100 €, según el caso</p>
-        </article>
-        <article class="serv-card reveal-up delay-1">
-          <div class="serv-icono"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
-          <h3 data-i18n="serv5-t">Seguridad y mantenimiento</h3>
-          <p data-i18n="serv5-d">Reviso y protejo lo que ya tienes con actualizaciones, cabeceras de seguridad, copias que de verdad se pueden restaurar y avisos si algo se cae.</p>
-          <p class="serv-precio" data-i18n-html="serv5-precio">De 0 € a unos 20 €, según el caso</p>
-        </article>
-        <article class="serv-card reveal-up delay-2">
-          <div class="serv-icono"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i></div>
-          <h3 data-i18n="serv6-t">Soporte técnico</h3>
-          <p data-i18n="serv6-d">Ordenadores, redes e incidencias, en persona en Córdoba o en remoto. Instalación, reparación, puesta a punto y asesoramiento.</p>
-          <p class="serv-precio" data-i18n-html="serv6-precio">De 0 € a unos 20 €, según el caso</p>
-        </article>
-      </div>
-      <p class="serv-nota reveal-up" data-i18n="serv-nota">Son precios aproximados: cada caso es distinto, y unos salen por menos y otros por más. Cada proyecto lleva su presupuesto cerrado y por escrito, con lo que incluye y los plazos, y sin compromiso.</p>
-
-    </div>
-  </section>
-
-
-  <!-- ========== 02 · PROYECTOS ========== -->
-  <section class="section section-alt" id="proyectos">
-    <div class="container">
-      <div class="section-header reveal-up">
-        <div class="section-num" aria-hidden="true">02</div>
         <span class="section-label" data-i18n="s03-label">Proyectos</span>
         <h2 class="section-title" data-i18n="s03-title">Trabajos reales, en producción</h2>
         <p class="section-intro" data-i18n="proj-intro">Proyectos reales: para clientes, en el trabajo y por mi cuenta. La mayoría están en producción y los puedes abrir.</p>
@@ -859,6 +805,60 @@ SEGURIDAD:
           <div class="imgss-dots" id="dotsProjects"></div>
         </div>
       </div>
+
+    </div>
+  </section>
+
+
+  <!-- ========== 02 · SERVICIOS ========== -->
+  <section class="section section-alt" id="servicios">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-num" aria-hidden="true">02</div>
+        <span class="section-label" data-i18n="s04-label">Servicios</span>
+        <h2 class="section-title" data-i18n="s04-title">Lo que puedo hacer por ti</h2>
+        <p class="section-intro" data-i18n="serv-intro">Desarrollo de aplicaciones multiplataforma, páginas web y servidores para negocios, asociaciones y particulares, en Córdoba y en remoto. Presupuesto cerrado y por escrito, sin sorpresas.</p>
+      </div>
+
+      <div class="serv-grid">
+        <article class="serv-card reveal-up">
+          <div class="serv-icono"><i class="fas fa-mobile-screen-button" aria-hidden="true"></i></div>
+          <h3 data-i18n="serv1-t">Apps multiplataforma</h3>
+          <p data-i18n="serv1-d">Una app para tu negocio, asociación o evento, en Android, en la web y en Windows con el mismo código (Flutter). También se instala en iPhone como app web, y lleva un panel para que publiques tú.</p>
+          <p class="serv-precio" data-i18n-html="serv1-precio">De 0 € a unos 1.200 €, según el caso</p>
+        </article>
+        <article class="serv-card reveal-up delay-1">
+          <div class="serv-icono"><i class="fas fa-globe" aria-hidden="true"></i></div>
+          <h3 data-i18n="serv2-t">Webs profesionales</h3>
+          <p data-i18n="serv2-d">Webs rápidas, adaptadas al móvil, en uno o varios idiomas y preparadas para Google. Desde una página de presentación hasta un WordPress completo que gestionas tú.</p>
+          <p class="serv-precio" data-i18n-html="serv2-precio">De 0 € a unos 200 € por una web sencilla de hasta 5 páginas</p>
+        </article>
+        <article class="serv-card reveal-up delay-2">
+          <div class="serv-icono"><i class="fas fa-server" aria-hidden="true"></i></div>
+          <h3 data-i18n="serv3-t">Servidores y alojamiento</h3>
+          <p data-i18n="serv3-d">Tu propio servidor (VPS) con Docker y Cloudflare, sin puertos abiertos, con copias de seguridad cifradas y con tu dominio y tu correo bien configurados.</p>
+          <p class="serv-precio" data-i18n-html="serv3-precio">De 0 € a unos 50 € por montarlo y protegerlo. El alquiler del servidor va aparte, desde unos 9 € al mes.</p>
+        </article>
+        <article class="serv-card reveal-up">
+          <div class="serv-icono"><i class="fas fa-right-left" aria-hidden="true"></i></div>
+          <h3 data-i18n="serv4-t">Migraciones</h3>
+          <p data-i18n="serv4-d">Paso tu web o tu blog (WordPress, Blogger…) a un alojamiento propio sin perder entradas, fotos ni posicionamiento.</p>
+          <p class="serv-precio" data-i18n-html="serv4-precio">De 0 € a unos 100 €, según el caso</p>
+        </article>
+        <article class="serv-card reveal-up delay-1">
+          <div class="serv-icono"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
+          <h3 data-i18n="serv5-t">Seguridad y mantenimiento</h3>
+          <p data-i18n="serv5-d">Reviso y protejo lo que ya tienes con actualizaciones, cabeceras de seguridad, copias que de verdad se pueden restaurar y avisos si algo se cae.</p>
+          <p class="serv-precio" data-i18n-html="serv5-precio">De 0 € a unos 20 €, según el caso</p>
+        </article>
+        <article class="serv-card reveal-up delay-2">
+          <div class="serv-icono"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i></div>
+          <h3 data-i18n="serv6-t">Soporte técnico</h3>
+          <p data-i18n="serv6-d">Ordenadores, redes e incidencias, en persona en Córdoba o en remoto. Instalación, reparación, puesta a punto y asesoramiento.</p>
+          <p class="serv-precio" data-i18n-html="serv6-precio">De 0 € a unos 20 €, según el caso</p>
+        </article>
+      </div>
+      <p class="serv-nota reveal-up" data-i18n="serv-nota">Son precios aproximados: cada caso es distinto, y unos salen por menos y otros por más. Cada proyecto lleva su presupuesto cerrado y por escrito, con lo que incluye y los plazos, y sin compromiso.</p>
 
     </div>
   </section>
