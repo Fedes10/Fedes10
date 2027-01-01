@@ -5518,7 +5518,6 @@ body {
 }
 
 .plegable-lab,
-.plegable-galeria,
 .plegable-normas {
   max-width: 980px;
   margin: 1rem auto 0
@@ -5948,4 +5947,35 @@ sup.ordinal {
 /* Al entrar en «emprender» no asoma la barra de apartados de F10 */
 .parte-emprender .section {
   scroll-margin-top: calc(var(--alto-barra) - 2px)
+}
+
+/* Los puntos de las galerías, más juntos en el móvil: con 27 fotos se salían por los lados */
+@media (max-width: 600px) {
+  .imgss-dots {
+    gap: 0.25rem
+  }
+
+  .imgss-dot {
+    width: 5px;
+    height: 5px;
+    padding: 0
+  }
+}
+
+/* En móviles de 360 a 380 px, el botón del menú se salía de la pantalla al bajar por la página */
+@media (max-width: 385px) {
+  .navbar,
+  .navbar.scrolled {
+    padding-left: 0.8rem;
+    padding-right: 0.8rem
+  }
+
+  .nav-actions {
+    gap: 0.35rem
+  }
+
+  .btn-cv.btn-cv-secundario {
+    padding-left: 0.6rem;
+    padding-right: 0.6rem
+  }
 }

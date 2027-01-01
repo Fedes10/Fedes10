@@ -166,7 +166,7 @@ SEGURIDAD:
             "itemOffered": {
               "@type": "Service",
               "name": "Cross-platform apps",
-              "description": "An app for your business, association or event, on Android, the web and Windows from a single codebase (Flutter). It also installs on iPhone as a web app, and comes with a panel so you can publish yourself.",
+              "description": "For Android, iPhone, web and Windows, with a panel to manage it yourself.",
               "provider": {
                 "@id": "https://fedes10.com/#fede"
               },
@@ -187,7 +187,7 @@ SEGURIDAD:
             "itemOffered": {
               "@type": "Service",
               "name": "Professional websites",
-              "description": "Fast, mobile-friendly websites, in one or more languages and ready for Google. From a one-page site to a full WordPress you manage yourself.",
+              "description": "Fast, mobile-friendly and ready for Google.",
               "provider": {
                 "@id": "https://fedes10.com/#fede"
               },
@@ -208,7 +208,7 @@ SEGURIDAD:
             "itemOffered": {
               "@type": "Service",
               "name": "Servers & hosting",
-              "description": "Your own server (VPS) with Docker and Cloudflare, with no open ports, encrypted backups, and your domain and email properly set up.",
+              "description": "Your own server, with encrypted backups and your domain and email set up.",
               "provider": {
                 "@id": "https://fedes10.com/#fede"
               },
@@ -229,7 +229,7 @@ SEGURIDAD:
             "itemOffered": {
               "@type": "Service",
               "name": "Migrations",
-              "description": "I move your website or blog (WordPress, Blogger…) to your own hosting without losing posts, photos or search rankings.",
+              "description": "Your website or blog moved to your own hosting, keeping its content and search rankings.",
               "provider": {
                 "@id": "https://fedes10.com/#fede"
               },
@@ -250,7 +250,7 @@ SEGURIDAD:
             "itemOffered": {
               "@type": "Service",
               "name": "Security & maintenance",
-              "description": "I review and protect what you already have with updates, security headers, backups that can actually be restored, and alerts if something goes down.",
+              "description": "Updates, backups and alerts if something goes down.",
               "provider": {
                 "@id": "https://fedes10.com/#fede"
               },
@@ -271,7 +271,7 @@ SEGURIDAD:
             "itemOffered": {
               "@type": "Service",
               "name": "Tech support",
-              "description": "Computers, networks and incidents, on-site in Córdoba or remotely. Installation, repair, tune-ups and advice.",
+              "description": "Computers, networks and incidents, on-site or remotely.",
               "provider": {
                 "@id": "https://fedes10.com/#fede"
               },
@@ -363,7 +363,7 @@ SEGURIDAD:
   <!-- Letras propias (sin pedir nada a Google): Manrope para todo y JetBrains Mono para los detalles -->
   <link rel="preload" href="../Fuentes/Manrope-Variable.woff" as="font" type="font/woff" crossorigin />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <link rel="stylesheet" href="../estilos.css?v=12e1a17fec" />
+  <link rel="stylesheet" href="../estilos.css?v=2850d61a8b" />
 </head>
 
 <body>
@@ -1006,10 +1006,8 @@ SEGURIDAD:
       </div>
 
       <!-- Galería de imágenes de logros -->
-      <details class="plegable plegable-galeria" data-uso="galeria-logros">
-          <summary><i class="fas fa-images" aria-hidden="true"></i> <span data-i18n="gallery-logros">Achievements gallery</span></summary>
-          <div class="plegable-dentro">
-
+      <div class="img-slideshow-section reveal-up">
+        <h3 class="slideshow-title"><i class="fas fa-images" aria-hidden="true"></i> <span data-i18n="gallery-logros">Achievements gallery</span></h3>
         <div class="img-slideshow">
           <div class="imgss-track" id="trackLogros">
             <img src="../Logros/andalucia-skills-collage.webp" alt="Andalucía Skills" class="imgss-slide" loading="lazy">
@@ -1039,8 +1037,7 @@ SEGURIDAD:
           <button type="button" class="imgss-btn imgss-next" data-i18n-attr="aria-label:galeria-siguiente" aria-label="Next image"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
           <div class="imgss-dots" id="dotsLogros"></div>
         </div>
-          </div>
-        </details>
+      </div>
       </div>
     </section>
   </div>
@@ -1329,10 +1326,8 @@ SEGURIDAD:
         </details>
 
       <!-- Galería de imágenes de proyectos -->
-      <details class="plegable plegable-galeria" data-uso="galeria-proyectos">
-          <summary><i class="fas fa-images" aria-hidden="true"></i> <span data-i18n="gallery-projects">Projects gallery</span></summary>
-          <div class="plegable-dentro">
-
+      <div class="img-slideshow-section reveal-up galeria-proyectos">
+        <h3 class="slideshow-title"><i class="fas fa-images" aria-hidden="true"></i> <span data-i18n="gallery-projects">Projects gallery</span></h3>
         <div class="img-slideshow">
           <div class="imgss-track" id="trackProjects">
             <img src="../Proyectos/el-regreso.webp" alt="El Regreso" class="imgss-slide" loading="lazy">
@@ -1368,8 +1363,7 @@ SEGURIDAD:
           <button type="button" class="imgss-btn imgss-next" data-i18n-attr="aria-label:galeria-siguiente" aria-label="Next image"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
           <div class="imgss-dots" id="dotsProjects"></div>
         </div>
-          </div>
-        </details>
+      </div>
       </div>
     </section>
 
@@ -1380,48 +1374,48 @@ SEGURIDAD:
       <div class="section-header reveal-up">
         <span class="section-label" data-i18n="s04-label">Services</span>
         <h2 class="section-title" data-i18n="s04-title">What I can do for you</h2>
-        <p class="section-intro" data-i18n="serv-intro">Cross-platform app development, websites and servers for businesses, associations and individuals, in Córdoba and remotely. A fixed, written quote with no surprises.</p>
+        <p class="section-intro" data-i18n="serv-intro">Custom apps, websites and servers, in Córdoba and remotely.</p>
       </div>
 
       <div class="serv-grid">
         <article class="serv-card reveal-up">
           <div class="serv-icono"><i class="fas fa-mobile-screen-button" aria-hidden="true"></i></div>
           <h3 data-i18n="serv1-t">Cross-platform apps</h3>
-          <p data-i18n="serv1-d">An app for your business, association or event, on Android, the web and Windows from a single codebase (Flutter). It also installs on iPhone as a web app, and comes with a panel so you can publish yourself.</p>
-          <p class="serv-precio" data-i18n-html="serv1-precio">From €0 to about €1,200, depending on the project</p>
+          <p data-i18n="serv1-d">For Android, iPhone, web and Windows, with a panel to manage it yourself.</p>
+          <p class="serv-precio" data-i18n-html="serv1-precio">From €0 to about €1,200</p>
         </article>
         <article class="serv-card reveal-up delay-1">
           <div class="serv-icono"><i class="fas fa-globe" aria-hidden="true"></i></div>
           <h3 data-i18n="serv2-t">Professional websites</h3>
-          <p data-i18n="serv2-d">Fast, mobile-friendly websites, in one or more languages and ready for Google. From a one-page site to a full WordPress you manage yourself.</p>
-          <p class="serv-precio" data-i18n-html="serv2-precio">From €0 to about €200 for a simple site of up to 5 pages</p>
+          <p data-i18n="serv2-d">Fast, mobile-friendly and ready for Google.</p>
+          <p class="serv-precio" data-i18n-html="serv2-precio">From €0 to about €200, up to 5 pages</p>
         </article>
         <article class="serv-card reveal-up delay-2">
           <div class="serv-icono"><i class="fas fa-server" aria-hidden="true"></i></div>
           <h3 data-i18n="serv3-t">Servers &amp; hosting</h3>
-          <p data-i18n="serv3-d">Your own server (VPS) with Docker and Cloudflare, with no open ports, encrypted backups, and your domain and email properly set up.</p>
-          <p class="serv-precio" data-i18n-html="serv3-precio">From €0 to about €50 to set it up and secure it. Server rental is separate, from about €9 a month.</p>
+          <p data-i18n="serv3-d">Your own server, with encrypted backups and your domain and email set up.</p>
+          <p class="serv-precio" data-i18n-html="serv3-precio">From €0 to about €50, plus rental (from about €9 a month)</p>
         </article>
         <article class="serv-card reveal-up">
           <div class="serv-icono"><i class="fas fa-right-left" aria-hidden="true"></i></div>
           <h3 data-i18n="serv4-t">Migrations</h3>
-          <p data-i18n="serv4-d">I move your website or blog (WordPress, Blogger…) to your own hosting without losing posts, photos or search rankings.</p>
-          <p class="serv-precio" data-i18n-html="serv4-precio">From €0 to about €100, depending on the project</p>
+          <p data-i18n="serv4-d">Your website or blog moved to your own hosting, keeping its content and search rankings.</p>
+          <p class="serv-precio" data-i18n-html="serv4-precio">From €0 to about €100</p>
         </article>
         <article class="serv-card reveal-up delay-1">
           <div class="serv-icono"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
           <h3 data-i18n="serv5-t">Security &amp; maintenance</h3>
-          <p data-i18n="serv5-d">I review and protect what you already have with updates, security headers, backups that can actually be restored, and alerts if something goes down.</p>
-          <p class="serv-precio" data-i18n-html="serv5-precio">From €0 to about €20, depending on the project</p>
+          <p data-i18n="serv5-d">Updates, backups and alerts if something goes down.</p>
+          <p class="serv-precio" data-i18n-html="serv5-precio">From €0 to about €20</p>
         </article>
         <article class="serv-card reveal-up delay-2">
           <div class="serv-icono"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i></div>
           <h3 data-i18n="serv6-t">Tech support</h3>
-          <p data-i18n="serv6-d">Computers, networks and incidents, on-site in Córdoba or remotely. Installation, repair, tune-ups and advice.</p>
-          <p class="serv-precio" data-i18n-html="serv6-precio">From €0 to about €20, depending on the project</p>
+          <p data-i18n="serv6-d">Computers, networks and incidents, on-site or remotely.</p>
+          <p class="serv-precio" data-i18n-html="serv6-precio">From €0 to about €20</p>
         </article>
       </div>
-      <p class="serv-nota reveal-up" data-i18n="serv-nota">These prices are approximate: every project is different, and some come out lower and some higher. Every project gets a fixed quote in writing, with what's included and the timeline, and no strings attached.</p>
+      <p class="serv-nota reveal-up" data-i18n="serv-nota">Approximate prices. Every project gets a fixed, written quote with no strings attached.</p>
 
     </div>
   </section>
@@ -1433,7 +1427,7 @@ SEGURIDAD:
       <div class="section-header reveal-up">
         <span class="section-label" data-i18n="met-label">Why me</span>
         <h2 class="section-title" data-i18n="met-title">What you don't see matters too</h2>
-        <p class="section-intro" data-i18n="met-intro">These days anyone can sell you an AI-made app in a few days. It may look fine, but what decides whether it still works a year from now is behind it.</p>
+        <p class="section-intro" data-i18n="met-intro">These days anyone can sell you an AI-made app in a few days.</p>
       </div>
 
       <div class="comparativa">
@@ -1686,7 +1680,7 @@ SEGURIDAD:
     <i class="fas fa-chevron-up" aria-hidden="true"></i>
   </button>
 
-  <script src="../script.js?v=5ad282eedb"></script>
+  <script src="../script.js?v=da969d4204"></script>
 
 </body>
 
