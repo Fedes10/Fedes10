@@ -6012,3 +6012,38 @@ html {
   line-height: 1.45;
   text-wrap: balance
 }
+
+/* ===== En el móvil, la experiencia un poco más grande y el stack un poco más pequeño ===== */
+@media (max-width: 760px) {
+  .timeline .tl-logo-wrap {
+    width: 56px;
+    height: 56px
+  }
+
+  .timeline .tl-header h3 {
+    font-size: 1rem
+  }
+
+  .timeline .tl-company-name {
+    font-size: 0.88rem
+  }
+
+  .timeline .tl-badge {
+    font-size: 0.77rem
+  }
+
+  .timeline .tl-tasks li,
+  .timeline .tl-description {
+    font-size: 0.92rem
+  }
+
+  .timeline .tl-tags span {
+    font-size: 0.76rem
+  }
+
+  .skills-grid .skill-pill,
+  .skills-grid .skill-group-destacado .skill-pill {
+    font-size: 0.73rem;
+    padding: 0.22rem 0.62rem
+  }
+}
