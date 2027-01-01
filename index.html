@@ -5,7 +5,7 @@
 ┃╭━━┫┃━┫╭╮┃┃━┫━━┫┃┃┃┃┃┃┃
 ┃┃╱╱┃┃━┫╰╯┃┃━╋━━┣╯╰┫╰━╯┃
 ╰╯╱╱╰━━┻━━┻━━┻━━┻━━┻━━━╯
-fedes10.com — currículum, portafolio y servicios · © 2024-2026 Federico Lora
+fedes10.com — currículum, portafolio y servicios · © 2024-2027 Federico Lora
 Todos los derechos reservados. Prohibida la copia, distribución o modificación sin autorización.
 
 IDIOMAS — una página por idioma, para que los buscadores lean las dos:
@@ -86,7 +86,7 @@ SEGURIDAD:
         "about": {
           "@id": "https://fedes10.com/#fede"
         },
-        "dateModified": "2026-12-19T00:00:00+00:00"
+        "dateModified": "2027-01-01T00:00:00+00:00"
       },
       {
         "@type": "Person",
@@ -363,7 +363,7 @@ SEGURIDAD:
   <!-- Letras propias (sin pedir nada a Google): Manrope para todo y JetBrains Mono para los detalles -->
   <link rel="preload" href="Fuentes/Manrope-Variable.woff" as="font" type="font/woff" crossorigin />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <link rel="stylesheet" href="estilos.css?v=f8b1cc3816" />
+  <link rel="stylesheet" href="estilos.css?v=e2fef52923" />
 </head>
 
 <body>
@@ -385,14 +385,26 @@ SEGURIDAD:
 
     <!-- data-section → la sección activa en script.js · data-i18n → su texto en idiomas.json -->
     <ul class="nav-links" id="navLinks">
-      <li><a href="#hero" data-section="hero"><span class="nav-num">00</span><span data-i18n="nav-inicio-link">Inicio</span></a></li>
-      <li><a href="#proyectos" data-section="proyectos"><span class="nav-num">01</span><span data-i18n="nav-proyectos">Proyectos</span></a></li>
-      <li><a href="#servicios" data-section="servicios"><span class="nav-num">02</span><span data-i18n="nav-servicios">Servicios</span></a></li>
-      <li><a href="#como-trabajo" data-section="como-trabajo"><span class="nav-num">03</span><span data-i18n="nav-como-trabajo">Cómo trabajo</span></a></li>
-      <li><a href="#sobre-mi" data-section="sobre-mi"><span class="nav-num">04</span><span data-i18n="nav-sobre-mi">Sobre mí</span></a></li>
-      <li><a href="#experiencia" data-section="experiencia"><span class="nav-num">05</span><span data-i18n="nav-experiencia">Experiencia</span></a></li>
-      <li><a href="#habilidades" data-section="habilidades"><span class="nav-num">06</span><span data-i18n="nav-habilidades">Habilidades</span></a></li>
-      <li><a href="#contacto" data-section="contacto"><span class="nav-num">09</span><span data-i18n="nav-contacto">Contacto</span></a></li>
+      <li><a href="#hero" data-parte="hero"><span data-i18n="nav-inicio-link">Inicio</span></a></li>
+      <li class="nav-grupo"><a href="#curriculum" data-parte="curriculum"><span data-i18n="nav-curriculum">Currículum</span></a>
+        <ul class="nav-sub">
+          <li><a href="#sobre-mi" data-section="sobre-mi"><span data-i18n="nav-sobre-mi">Sobre mí</span></a></li>
+          <li><a href="#experiencia" data-section="experiencia"><span data-i18n="nav-experiencia">Experiencia</span></a></li>
+          <li><a href="#habilidades" data-section="habilidades"><span data-i18n="nav-habilidades">Habilidades</span></a></li>
+          <li><a href="#formacion" data-section="formacion"><span data-i18n="s06-label">Formación</span></a></li>
+          <li><a href="#logros" data-section="logros"><span data-i18n="s07-label">Logros</span></a></li>
+        </ul>
+      </li>
+      <li class="nav-grupo"><a href="#f10" data-parte="f10"><span data-i18n="nav-f10">F10 · Apps y webs</span></a>
+        <ul class="nav-sub">
+          <li><a href="#proyectos" data-section="proyectos"><span data-i18n="nav-proyectos">Proyectos</span></a></li>
+          <li><a href="#servicios" data-section="servicios"><span data-i18n="nav-servicios">Servicios</span></a></li>
+          <li><a href="#por-que" data-section="por-que"><span data-i18n="met-label">Por qué conmigo</span></a></li>
+          <li><a href="#como-trabajo" data-section="como-trabajo"><span data-i18n="nav-como-trabajo">Cómo trabajo</span></a></li>
+          <li><a href="#emprender" data-section="emprender"><span data-i18n="s10-label">Emprender</span></a></li>
+        </ul>
+      </li>
+      <li><a href="#contacto" data-parte="contacto"><span data-i18n="nav-contacto">Contacto</span></a></li>
     </ul>
 
     <div class="nav-actions">
@@ -422,48 +434,44 @@ SEGURIDAD:
 
 
   <!-- ========== HERO ========== -->
-  <header class="hero hero-comercial" id="hero">
+  <header class="hero portada" id="hero">
     <div class="hero-bg" aria-hidden="true">
       <div class="grid-overlay"></div>
       <div class="orb orb-1"></div>
       <div class="orb orb-2"></div>
       <div class="orb orb-3"></div>
     </div>
-    <div class="hero-grid">
-      <div class="hero-texto">
-        <h1 class="hero-titulo reveal-up delay-1">
+    <div class="portada-dentro">
+      <div class="portada-cabeza reveal-up">
+        <h1 class="hero-titulo">
           <span class="hero-nombre">Fedes10</span>
-          <span class="hero-promesa" data-i18n-html="hero-promesa">Desarrollador de <em>apps y webs a medida</em></span>
+          <span class="hero-promesa" data-i18n-html="portada-promesa">Desarrollador full stack <em>y de apps multiplataforma</em></span>
         </h1>
-        <p class="hero-lead reveal-up delay-2" data-i18n-html="hero-lead">Rápidas, seguras y fáciles de usar. Me encargo de todo, desde el diseño hasta la configuración del servidor.</p>
-        <p class="hero-cierre reveal-up delay-2"><strong data-i18n="hero-cierre1">Siete proyectos ya funcionando</strong><span data-i18n="hero-cierre2">El tuyo puede ser el siguiente.</span></p>
-        <div class="hero-cta reveal-up delay-3">
-          <a href="#contacto" class="btn-primary"><span data-i18n="hero-btn-contacto">Cuéntame tu proyecto</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
-          <a href="#proyectos" class="btn-outline"><span data-i18n="hero-btn-trabajos">Ver trabajos</span></a>
-          <a href="#emprender" class="btn-outline btn-emprender"><i class="fas fa-handshake" aria-hidden="true"></i> <span data-i18n="hero-btn-emprender">Emprender juntos</span></a>
-        </div>
-        <p class="hero-disponible reveal-up delay-3"><span class="disponible-punto"></span><span data-i18n="hero-badge">Disponible para nuevos proyectos</span></p>
-        <ul class="hero-pruebas reveal-up delay-4">
-          <li><i class="fas fa-layer-group" aria-hidden="true"></i><span data-i18n="hero-prueba1">App, web y servidor</span></li>
-          <li><i class="fas fa-euro-sign" aria-hidden="true"></i><span data-i18n="hero-prueba2">Webs de 0 € a unos 200 €</span></li>
-          <li><i class="fas fa-file-signature" aria-hidden="true"></i><span data-i18n="hero-prueba3">Presupuesto cerrado y sin compromiso</span></li>
-        </ul>
+        <p class="hero-lead" data-i18n-html="portada-lead">Por las mañanas desarrollo y dirijo proyectos en CleverByte. Por las tardes hago apps, webs y servidores a medida como <strong>F10</strong>.</p>
       </div>
-      <div class="hero-escaparate reveal-right delay-2" aria-hidden="true">
-        <figure class="escaparate-pieza escaparate-1"><img src="Proyectos/app-guadalupe-2026.webp" alt="" width="960" height="600" /></figure>
-        <figure class="escaparate-pieza escaparate-2"><img src="Proyectos/faiten.webp" alt="" width="960" height="600" /></figure>
-        <figure class="escaparate-pieza escaparate-3 proj-media-icono proj-media-omcc">
-          <i class="fas fa-earth-europe"></i>
-          <span class="proj-media-texto">OMCC</span>
-          <span class="escaparate-privado"><i class="fas fa-lock"></i><span data-i18n="hero-privado">Proyecto privado</span></span>
-        </figure>
-        <p class="escaparate-pie"><span class="sello-punto"></span><span data-i18n="hero-sello">Guadalupe 2026 y Faiten, ya funcionando</span></p>
-      </div>
-    </div>
-    <div class="hero-scroll-hint" aria-hidden="true">
-      <div class="scroll-arrow-anim">
-        <i class="fas fa-chevron-down"></i>
-        <i class="fas fa-chevron-down"></i>
+
+      <!-- Las dos puertas: cada una lleva a su parte de la página -->
+      <div class="puertas">
+        <a href="#curriculum" class="puerta puerta-cv reveal-up delay-1">
+          <span class="puerta-etiqueta"><i class="fas fa-user" aria-hidden="true"></i> <span data-i18n="nav-curriculum">Currículum</span></span>
+          <span class="puerta-titulo" data-i18n="puerta-cv-titulo">Quién soy y qué sé hacer</span>
+          <span class="puerta-datos">
+            <span class="puerta-dato"><i class="fas fa-briefcase" aria-hidden="true"></i><span data-i18n-html="puerta-cv1"><strong>CleverByte</strong>Desarrollador full stack y director de proyectos</span></span>
+            <span class="puerta-dato"><i class="fas fa-graduation-cap" aria-hidden="true"></i><span data-i18n-html="puerta-cv2"><strong>DAM, 2.º curso</strong>Con ASIR y SMR terminados</span></span>
+            <span class="puerta-dato"><i class="fas fa-award" aria-hidden="true"></i><span data-i18n-html="puerta-cv3"><strong>Andalucía Skills 2025</strong>Finalista en Administración de Sistemas en Red</span></span>
+          </span>
+          <span class="puerta-ir"><span data-i18n="puerta-cv-ir">Ver mi currículum</span> <i class="fas fa-arrow-down" aria-hidden="true"></i></span>
+        </a>
+        <a href="#f10" class="puerta puerta-f10 reveal-up delay-2">
+          <span class="puerta-etiqueta"><img src="Imagenes/logo-f10-192.png" alt="" width="26" height="26" /> <span>F10</span></span>
+          <span class="puerta-titulo" data-i18n="puerta-f10-titulo">Apps y webs a medida</span>
+          <span class="puerta-fotos" aria-hidden="true">
+            <img src="Proyectos/coro-esperanza.webp" alt="" width="960" height="600" />
+            <img src="Proyectos/sevilla-2027.webp" alt="" width="960" height="600" />
+            <img src="Proyectos/faiten.webp" alt="" width="960" height="600" />
+          </span>
+          <span class="puerta-ir"><span data-i18n="puerta-f10-ir">Ver proyectos y servicios</span> <i class="fas fa-arrow-down" aria-hidden="true"></i></span>
+        </a>
       </div>
     </div>
   </header>
@@ -471,451 +479,32 @@ SEGURIDAD:
 
   <main>
 
-  <!-- ========== POR QUÉ CONMIGO (sin número: es la continuación de la cabecera) ========== -->
-  <section class="section section-alt metodo" id="por-que">
-    <div class="container">
-      <div class="section-header reveal-up">
-        <span class="section-label" data-i18n="met-label">Por qué conmigo</span>
-        <h2 class="section-title" data-i18n="met-title">Lo que no se ve también cuenta</h2>
-        <p class="section-intro" data-i18n="met-intro">Hoy cualquiera vende una app hecha con IA en pocos días. Por fuera puede quedar bien, pero lo que decide si funciona dentro de un año está detrás.</p>
-      </div>
-
-      <div class="comparativa">
-        <div class="comp-col comp-otros reveal-left">
-          <h3><i class="fas fa-bolt" aria-hidden="true"></i><span data-i18n="comp-otros-t">Hecha deprisa con IA</span></h3>
-          <ul>
-            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o1">Buena apariencia, pero código sin revisar ni probar</span></li>
-            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o2">Contraseñas y claves dentro del código</span></li>
-            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o3">Acceso al servidor con contraseña y puertos expuestos a internet</span></li>
-            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o4">Servicios sin aislar y con permisos de administrador</span></li>
-            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o5">Sin copias de seguridad, o sin comprobar que se pueden restaurar</span></li>
-            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o6">Cambios directos en producción, sin forma de volver atrás</span></li>
-            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o7">Sin documentación de cómo está montada</span></li>
-          </ul>
-        </div>
-        <div class="comp-col comp-yo reveal-right">
-          <h3><i class="fas fa-shield-halved" aria-hidden="true"></i><span data-i18n="comp-yo-t">Hecha conmigo</span></h3>
-          <ul>
-            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n="comp-y1">Diseño y código revisados por mí, con pruebas automáticas</span></li>
-            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n="comp-y2">Secretos fuera del código, en ficheros que nunca suben a GitHub</span></li>
-            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n="comp-y3">Acceso solo con llave SSH, cortafuegos y bloqueo de ataques con fail2ban</span></li>
-            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n="comp-y4">Cada servicio en su contenedor Docker, sin permisos de administrador</span></li>
-            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n="comp-y5">Copias cifradas y un vigilante que avisa al momento si algo se cae</span></li>
-            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n="comp-y6">Cada cambio en su rama, revisado y con su número de versión para poder volver atrás</span></li>
-            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n="comp-y7">Todo documentado, con cada decisión y cada fallo apuntados</span></li>
-          </ul>
-        </div>
-      </div>
-
-      <figure class="metodo-cita reveal-up">
-        <img src="Imagenes/FotoFedeCV.webp" alt="" class="cita-foto" width="832" height="1264" loading="lazy" />
+  <!-- ========== PARTE 1 · CURRÍCULUM ========== -->
+  <div class="parte parte-cv" data-parte="curriculum">
+    <header class="parte-cabeza parte-cabeza-cv" id="curriculum">
+      <div class="container parte-cabeza-dentro">
         <div>
-          <blockquote data-i18n-html="met-historia">Empecé programando a mano. Hoy la IA es una herramienta más, y muy buena, pero <strong>no sustituye saber qué hay detrás</strong>.</blockquote>
-          <figcaption>Fedes10</figcaption>
+          <h2 class="parte-titulo" data-i18n="nav-curriculum">Currículum</h2>
+          <p class="parte-lead" data-i18n="parte-cv-lead">Mi experiencia, lo que sé hacer y lo que he estudiado.</p>
         </div>
-      </figure>
-
-      <div class="metodo-normas reveal-up">
-        <h3 class="metodo-normas-titulo" data-i18n="normas-titulo">Las normas que aplico en cada proyecto</h3>
-        <ul>
-          <li><i class="fas fa-shield-halved" aria-hidden="true"></i><span data-i18n-html="norma1"><strong>Servidor blindado</strong>Lo protejo paso a paso, desde quién puede entrar hasta las copias de seguridad</span></li>
-          <li><i class="fas fa-cubes" aria-hidden="true"></i><span data-i18n-html="norma2"><strong>Cada parte, aislada</strong>Cada pieza funciona por separado y solo con los permisos que necesita</span></li>
-          <li><i class="fas fa-code-branch" aria-hidden="true"></i><span data-i18n-html="norma3"><strong>Control de versiones</strong>Cada cambio queda registrado, revisado y con su número de versión</span></li>
-          <li><i class="fas fa-cloud" aria-hidden="true"></i><span data-i18n-html="norma4"><strong>Publicación segura</strong>Tu web sale a internet siempre con HTTPS y sin abrir puertas en el servidor</span></li>
-          <li><i class="fas fa-tower-observation" aria-hidden="true"></i><span data-i18n-html="norma5"><strong>Vigilancia continua</strong>Me avisa al momento si algo se cae, se llena o alguien intenta entrar</span></li>
-          <li><i class="fas fa-book" aria-hidden="true"></i><span data-i18n-html="norma6"><strong>Documentación</strong>Una guía de cada proyecto que explica cómo está montado y por qué</span></li>
-        </ul>
+        <a href="CV-Federico-Lora.pdf?v=20261129" class="btn-primary" download data-i18n-attr="href:cv-pdf"><i class="fa-regular fa-file" aria-hidden="true"></i> <span data-i18n="nav-btn-cv">Descargar CV</span></a>
       </div>
-    </div>
-  </section>
+    </header>
 
+    <nav class="parte-indice" data-i18n-attr="aria-label:indice-cv" aria-label="Apartados del currículum">
+      <div class="parte-indice-dentro">
+        <a href="#sobre-mi" data-section="sobre-mi"><span data-i18n="nav-sobre-mi">Sobre mí</span></a>
+        <a href="#experiencia" data-section="experiencia"><span data-i18n="nav-experiencia">Experiencia</span></a>
+        <a href="#habilidades" data-section="habilidades"><span data-i18n="nav-habilidades">Habilidades</span></a>
+        <a href="#formacion" data-section="formacion"><span data-i18n="s06-label">Formación</span></a>
+        <a href="#logros" data-section="logros"><span data-i18n="s07-label">Logros</span></a>
+      </div>
+    </nav>
 
-  <!-- ========== 01 · PROYECTOS ========== -->
-  <section class="section" id="proyectos">
+    <!-- sobre-mi -->
+    <section class="section" id="sobre-mi">
     <div class="container">
       <div class="section-header reveal-up">
-        <div class="section-num" aria-hidden="true">01</div>
-        <span class="section-label" data-i18n="s03-label">Proyectos</span>
-        <h2 class="section-title" data-i18n="s03-title">Trabajos reales, en producción</h2>
-        <p class="section-intro" data-i18n="proj-intro">Proyectos reales: para clientes, en el trabajo y por mi cuenta. La mayoría están en producción y los puedes abrir.</p>
-      </div>
-
-      <!-- Filtros: cada tarjeta dice a qué grupos pertenece en data-cat -->
-      <div class="proj-filtros reveal-up" role="group" data-i18n-attr="aria-label:filtro-grupo" aria-label="Filtrar proyectos">
-        <button type="button" class="proj-filtro activo" data-filtro="todos" aria-pressed="true" data-i18n="filtro-todos">Todos</button>
-        <button type="button" class="proj-filtro" data-filtro="cliente" aria-pressed="false" data-i18n="filtro-clientes">Clientes</button>
-        <button type="button" class="proj-filtro" data-filtro="app" aria-pressed="false" data-i18n="filtro-apps">Apps</button>
-        <button type="button" class="proj-filtro" data-filtro="web" aria-pressed="false" data-i18n="filtro-webs">Webs</button>
-        <button type="button" class="proj-filtro" data-filtro="servidor" aria-pressed="false" data-i18n="filtro-servidores">Servidores</button>
-      </div>
-
-      <div class="proj-grid">
-
-        <!-- Coro Joven Esperanza -->
-        <article class="proj-card reveal-up" id="p-coro" data-cat="cliente app web servidor">
-          <div class="proj-media proj-media-claro">
-            <img src="Proyectos/coro-esperanza.webp" alt="Coro Joven Esperanza" data-i18n-attr="alt:p-coro-titulo" width="960" height="600" loading="lazy" />
-            <div class="proj-badges"><span class="badge badge-cliente" data-i18n="tipo-cliente">Cliente</span><span class="badge badge-vivo" data-i18n="estado-produccion">En producción</span></div>
-          </div>
-          <div class="proj-content">
-            <span class="proj-fecha" data-i18n="p-coro-fecha">Nov 2026 – hoy</span>
-            <h3 class="proj-titulo" data-i18n="p-coro-titulo">Coro Joven Esperanza</h3>
-            <p class="proj-sub" data-i18n="p-coro-sub">Web y app del coro de una parroquia</p>
-            <p class="proj-desc" data-i18n="p-coro-desc">La web y la app del coro joven de una parroquia de Córdoba: canciones con letra, acordes y audios para cantar con el móvil en la mano, la agenda de misas y ensayos, avisos y una web de presentación para bodas y celebraciones. Funciona sin conexión, con panel de administración, notificaciones y estadísticas de uso sin guardar IP. Un proyecto sin coste.</p>
-            <ul class="proj-tags"><li>Flutter</li><li>PWA</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker</li><li>Cloudflare</li></ul>
-            <div class="proj-links">
-              <a href="https://coro.parroquiaesperanza.es/" target="_blank" rel="noopener" class="proj-link"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i><span data-i18n="proj-abrir-app">Abrir la app</span></a>
-            </div>
-          </div>
-        </article>
-
-        <!-- App de Guadalupe -->
-        <article class="proj-card reveal-up" id="p-guadalupe" data-cat="cliente app">
-          <div class="proj-media proj-media-claro">
-            <img src="Proyectos/app-guadalupe-2026.webp" alt="App de Guadalupe" data-i18n-attr="alt:p-guadalupe-titulo" width="690" height="431" loading="lazy" />
-            <div class="proj-badges"><span class="badge badge-cliente" data-i18n="tipo-cliente">Cliente</span><span class="badge badge-vivo" data-i18n="estado-produccion">En producción</span></div>
-          </div>
-          <div class="proj-content">
-            <span class="proj-fecha" data-i18n="p-guadalupe-fecha">Sep – Oct 2026</span>
-            <h3 class="proj-titulo" data-i18n="p-guadalupe-titulo">App de Guadalupe</h3>
-            <p class="proj-sub" data-i18n="p-guadalupe-sub">Peregrinación 2026 · móvil y web</p>
-            <p class="proj-desc" data-i18n="p-guadalupe-desc">La app oficial de la peregrinación a Guadalupe 2026: cuenta atrás, el programa día a día, qué llevar y dónde se duerme, las catequesis y los cantos y la oración de cada día (con el rosario guiado), en el móvil y en la web, y sin conexión. API en FastAPI con panel de administración y PostgreSQL.</p>
-            <ul class="proj-tags"><li>Flutter</li><li>PWA</li><li>Android</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker</li><li>Cloudflare</li></ul>
-            <div class="proj-links">
-              <a href="https://guadalupe2026.duckdns.org/" target="_blank" rel="noopener" class="proj-link"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i><span data-i18n="proj-abrir-app">Abrir la app</span></a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Asociación Génesis -->
-        <article class="proj-card reveal-up delay-1" id="p-genesis" data-cat="cliente web servidor">
-          <div class="proj-media proj-media-claro">
-            <img src="Proyectos/genesis.webp" alt="Génesis" width="960" height="600" loading="lazy" />
-            <div class="proj-badges"><span class="badge badge-cliente" data-i18n="tipo-cliente">Cliente</span><span class="badge badge-vivo" data-i18n="estado-produccion">En producción</span></div>
-          </div>
-          <div class="proj-content">
-            <span class="proj-fecha" data-i18n="p-genesis-fecha">Sep 2026 – hoy</span>
-            <h3 class="proj-titulo" data-i18n="p-genesis-titulo">Asociación Génesis</h3>
-            <p class="proj-sub" data-i18n="p-genesis-sub">Web en WordPress a medida</p>
-            <p class="proj-desc" data-i18n="p-genesis-desc">La web de una asociación cultural de Córdoba con un tema de WordPress hecho a medida (modo oscuro, junta directiva, recetas y álbum), en Docker endurecido y con copias diarias cifradas. En curso: migrar su blog de Blogger, con 261 entradas.</p>
-            <ul class="proj-tags"><li>WordPress</li><li>PHP</li><li>MariaDB</li><li>Docker</li><li>Cloudflare</li></ul>
-            <div class="proj-links">
-              <a href="https://genesis.fedes10.com/" target="_blank" rel="noopener" class="proj-link"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i><span data-i18n="proj-ver-web">Ver web</span></a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Cursillos de Cristiandad (OMCC) -->
-        <article class="proj-card reveal-up delay-2" id="p-omcc" data-cat="cliente app servidor">
-          <div class="proj-media proj-media-icono proj-media-omcc" aria-hidden="true">
-            <i class="fas fa-earth-europe"></i>
-            <span class="proj-media-texto">OMCC</span>
-            <div class="proj-badges"><span class="badge badge-cliente" data-i18n="tipo-cliente">Cliente</span><span class="badge badge-obra" data-i18n="estado-desarrollo">En desarrollo</span></div>
-          </div>
-          <div class="proj-content">
-            <span class="proj-fecha" data-i18n="p-omcc-fecha">Sep 2026 – hoy</span>
-            <h3 class="proj-titulo" data-i18n="p-omcc-titulo">Cursillos de Cristiandad</h3>
-            <p class="proj-sub" data-i18n="p-omcc-sub">App internacional · español e inglés</p>
-            <p class="proj-desc" data-i18n="p-omcc-desc">La aplicación del Organismo Mundial de Cursillos de Cristiandad (OMCC): instalable en el móvil, en español e inglés y con un panel para que el propio movimiento publique. Incluye preparar y proteger su servidor.</p>
-            <ul class="proj-tags"><li>Flutter</li><li>Python</li><li>PostgreSQL</li><li>Docker</li><li>VPS</li></ul>
-            <div class="proj-links">
-              <span class="proj-link proj-link-off"><i class="fas fa-lock" aria-hidden="true"></i><span data-i18n="proj-privado">Código privado</span></span>
-            </div>
-          </div>
-        </article>
-
-        <!-- Web del Encuentro Mundial de Cursillos, Sevilla 2027 -->
-        <article class="proj-card reveal-up delay-1" id="p-sevilla" data-cat="cliente web servidor">
-          <div class="proj-media proj-media-claro">
-            <img src="Proyectos/sevilla-2027.webp" alt="Encuentro Mundial Sevilla 2027" data-i18n-attr="alt:p-sevilla-titulo" width="960" height="600" loading="lazy" />
-            <div class="proj-badges"><span class="badge badge-cliente" data-i18n="tipo-cliente">Cliente</span><span class="badge badge-vivo" data-i18n="estado-produccion">En producción</span></div>
-          </div>
-          <div class="proj-content">
-            <span class="proj-fecha" data-i18n="p-sevilla-fecha">Oct 2026 – hoy</span>
-            <h3 class="proj-titulo" data-i18n="p-sevilla-titulo">Encuentro Mundial Sevilla 2027</h3>
-            <p class="proj-sub" data-i18n="p-sevilla-sub">Web oficial bilingüe con área privada</p>
-            <p class="proj-desc" data-i18n="p-sevilla-desc">La web oficial del X Encuentro Mundial de Cursillos de Cristiandad (Sevilla, abril de 2027), en español e inglés: noticias, programa y vídeos, pensada para un público mayor, con un botón para agrandar toda la letra. La organización lo edita todo desde un área privada, con un editor tipo Word y los dos idiomas lado a lado. Estadísticas de visitas sin guardar IP.</p>
-            <ul class="proj-tags"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>nginx</li><li>Docker</li><li>Cloudflare</li></ul>
-            <div class="proj-links">
-              <a href="https://sevilla2027.omcc-cursillos.org/" target="_blank" rel="noopener" class="proj-link"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i><span data-i18n="proj-ver-web">Ver web</span></a>
-            </div>
-          </div>
-        </article>
-
-        <!-- CleverFactu y Dolibarr -->
-        <article class="proj-card reveal-up" id="p-clever" data-cat="web servidor">
-          <div class="proj-media proj-media-claro">
-            <img src="Proyectos/WebCleverFactu.webp" alt="CleverFactu" width="1482" height="908" loading="lazy" />
-            <div class="proj-badges"><span class="badge badge-trabajo" data-i18n="tipo-trabajo">Trabajo</span></div>
-          </div>
-          <div class="proj-content">
-            <span class="proj-fecha" data-i18n="p-clever-fecha">Feb 2026</span>
-            <h3 class="proj-titulo" data-i18n="p-clever-titulo">CleverFactu y Dolibarr</h3>
-            <p class="proj-sub" data-i18n="p-clever-sub">Proyectos en CleverByte</p>
-            <p class="proj-desc" data-i18n="p-clever-desc">Los formularios de registro y de prueba gratuita de la nueva web de CleverFactu, el ERP Dolibarr en Docker con PostgreSQL, con una herramienta para activar y desactivar sus módulos, y migraciones de servidores WordPress.</p>
-            <ul class="proj-tags"><li>Dolibarr</li><li>Docker</li><li>PostgreSQL</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>WordPress</li></ul>
-            <div class="proj-links">
-              <a href="https://www.cleverbyte.es/" target="_blank" rel="noopener" class="proj-link"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i><span data-i18n="proj-ver-web">Ver web</span></a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Faiten -->
-        <article class="proj-card reveal-up delay-1" id="p-faiten" data-cat="app servidor">
-          <div class="proj-media">
-            <img src="Proyectos/faiten.webp" alt="Faiten" width="918" height="574" loading="lazy" />
-            <div class="proj-badges"><span class="badge badge-personal" data-i18n="tipo-personal">Personal</span><span class="badge badge-vivo" data-i18n="estado-produccion">En producción</span></div>
-          </div>
-          <div class="proj-content">
-            <span class="proj-fecha" data-i18n="p-faiten-fecha">Ago 2026 – hoy</span>
-            <h3 class="proj-titulo">Faiten</h3>
-            <p class="proj-sub" data-i18n="p-faiten-sub">App de inteligencia personal</p>
-            <p class="proj-desc" data-i18n="p-faiten-desc">Una capa de inteligencia personal para el móvil: conecta las fuentes de la vida digital de una persona, entiende lo que pasa en ellas y le dice qué merece su atención. App en Flutter para Android y web, panel de control propio y bot de Discord, con despliegue automático a mi VPS y vuelta atrás si algo falla.</p>
-            <ul class="proj-tags"><li>Flutter</li><li>Android</li><li>PostgreSQL</li><li>Docker</li><li>Python</li><li>React</li><li>TypeScript</li><li>Astro</li><li>GitHub Actions</li></ul>
-            <div class="proj-links">
-              <a href="https://faiten.fedes10.com/" target="_blank" rel="noopener" class="proj-link"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i><span data-i18n="proj-ver-web">Ver web</span></a>
-            </div>
-          </div>
-        </article>
-
-        <!-- El Regreso -->
-        <article class="proj-card reveal-up delay-2" id="p-regreso" data-cat="web servidor">
-          <div class="proj-media">
-            <img src="Proyectos/el-regreso.webp" alt="El Regreso" width="960" height="600" loading="lazy" />
-            <div class="proj-badges"><span class="badge badge-personal" data-i18n="tipo-personal">Personal</span><span class="badge badge-vivo" data-i18n="estado-produccion">En producción</span></div>
-          </div>
-          <div class="proj-content">
-            <span class="proj-fecha" data-i18n="p-regreso-fecha">Ago – Sep 2026</span>
-            <h3 class="proj-titulo">El Regreso</h3>
-            <p class="proj-sub" data-i18n="p-regreso-sub">Servidor de Minecraft con mods</p>
-            <p class="proj-desc" data-i18n="p-regreso-desc">Servidor privado de Minecraft 1.21 con 44 mods: web pública con el estado en vivo, panel de administración con avisos push, lanzador propio en C# y cambios de recetas por datapack, sin que nadie tenga que actualizar nada.</p>
-            <ul class="proj-tags"><li>Linux</li><li>Docker</li><li>Caddy</li><li>Cloudflare</li><li>NeoForge</li><li>C#</li></ul>
-            <div class="proj-links">
-              <a href="https://mc.fedes10.com/" target="_blank" rel="noopener" class="proj-link"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i><span data-i18n="proj-ver-web">Ver web</span></a>
-            </div>
-          </div>
-        </article>
-
-        <!-- fedes10.com -->
-        <article class="proj-card reveal-up" id="p-fedes10" data-cat="web servidor">
-          <div class="proj-media proj-media-icono proj-media-fedes10" aria-hidden="true">
-            <span class="proj-media-texto">fedes10<b>.com</b></span>
-            <div class="proj-badges"><span class="badge badge-personal" data-i18n="tipo-personal">Personal</span><span class="badge badge-vivo" data-i18n="estado-produccion">En producción</span></div>
-          </div>
-          <div class="proj-content">
-            <span class="proj-fecha" data-i18n="p-fedes10-fecha">2024 – hoy</span>
-            <h3 class="proj-titulo">fedes10.com</h3>
-            <p class="proj-sub" data-i18n="p-fedes10-sub">Esta web y su servidor</p>
-            <p class="proj-desc" data-i18n="p-fedes10-desc">HTML, CSS y JavaScript puros, en dos idiomas y con modo claro y oscuro. La sirve un nginx sin root y de solo lectura detrás de un túnel de Cloudflare: cero puertos abiertos y una política de seguridad de contenido estricta.</p>
-            <ul class="proj-tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>nginx</li><li>Cloudflare</li></ul>
-            <div class="proj-links">
-              <a href="https://github.com/Fedes10/Fedes10" target="_blank" rel="noopener" class="proj-link"><i class="fab fa-github" aria-hidden="true"></i><span data-i18n="proj-ver-codigo">Ver código</span></a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Remoto F10 -->
-        <article class="proj-card reveal-up delay-1" id="p-remoto" data-cat="app servidor">
-          <div class="proj-media">
-            <img src="Proyectos/remoto-f10.webp" alt="Remoto F10" width="960" height="600" loading="lazy" />
-            <div class="proj-badges"><span class="badge badge-personal" data-i18n="tipo-personal">Personal</span><span class="badge badge-obra" data-i18n="estado-pruebas">En pruebas</span></div>
-          </div>
-          <div class="proj-content">
-            <span class="proj-fecha" data-i18n="p-remoto-fecha">Sep 2026</span>
-            <h3 class="proj-titulo">Remoto F10</h3>
-            <p class="proj-sub" data-i18n="p-remoto-sub">Mi propio escritorio remoto</p>
-            <p class="proj-desc" data-i18n="p-remoto-desc">Mi sustituto de AnyDesk y TeamViewer: una red privada propia con WireGuard, escritorio remoto para el día a día y streaming de baja latencia para juegos y vídeo, con una app en Flutter que lo instala todo.</p>
-            <ul class="proj-tags"><li>WireGuard</li><li>VPN</li><li>Flutter</li><li>Docker</li></ul>
-            <div class="proj-links">
-              <span class="proj-link proj-link-off"><i class="fas fa-lock" aria-hidden="true"></i><span data-i18n="proj-privado">Código privado</span></span>
-            </div>
-          </div>
-        </article>
-
-        <!-- DAM Fede -->
-        <article class="proj-card reveal-up delay-2" id="p-dam" data-cat="app">
-          <div class="proj-media proj-media-icono proj-media-dam" aria-hidden="true">
-            <i class="fas fa-graduation-cap"></i>
-            <span class="proj-media-texto">DAM <b>Fede</b></span>
-            <div class="proj-badges"><span class="badge badge-personal" data-i18n="tipo-personal">Personal</span></div>
-          </div>
-          <div class="proj-content">
-            <span class="proj-fecha" data-i18n="p-dam-fecha">Oct 2026</span>
-            <h3 class="proj-titulo">DAM Fede</h3>
-            <p class="proj-sub" data-i18n="p-dam-sub">App de escritorio para Windows</p>
-            <p class="proj-desc" data-i18n="p-dam-desc">Organiza mi curso: entregas, horario, notas y calendario. Importa el calendario de Moodle y comprueba lo entregado, trae su propio instalador con actualizaciones y un widget flotante con la clase de ahora.</p>
-            <ul class="proj-tags"><li>Flutter</li><li>Windows</li><li>Moodle</li><li>iCalendar</li></ul>
-            <div class="proj-links">
-              <span class="proj-link proj-link-off"><i class="fas fa-lock" aria-hidden="true"></i><span data-i18n="proj-privado">Código privado</span></span>
-            </div>
-          </div>
-        </article>
-
-      </div>
-
-      <!-- Más del laboratorio: lo pequeño, en una lista -->
-      <div class="lab reveal-up">
-        <h3 class="lab-titulo"><i class="fas fa-flask" aria-hidden="true"></i> <span data-i18n="lab-titulo">Más del laboratorio</span></h3>
-        <ul class="lab-lista">
-          <li><span class="lab-fecha">Oct 2026</span><span class="lab-texto" data-i18n-html="lab-fs22"><strong>Fede Pack</strong> · mod de Farming Simulator 22 generado con Python, con modelos 3D propios (Blender) y scripts en Lua</span></li>
-          <li><span class="lab-fecha">Sep 2026</span><span class="lab-texto" data-i18n-html="lab-sai"><strong>Web SAI PC</strong> · panel local para vigilar el SAI de mi PC, con un servidor en Python</span></li>
-          <li><span class="lab-fecha">Sep 2026</span><span class="lab-texto" data-i18n-html="lab-cifrado"><strong>Cifrado de imágenes</strong> · herramienta en Python</span><a class="lab-link" href="https://github.com/Fedes10/Cifrado-Imagenes-Fede" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></li>
-          <li><span class="lab-fecha">Mar 2026</span><span class="lab-texto" data-i18n-html="lab-java"><strong>Apuntes de Java</strong> · web de apuntes para DAM</span><a class="lab-link" href="https://github.com/Fedes10/ApuntesJava-DAM" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></li>
-          <li><span class="lab-fecha">Jan – Feb 2026</span><span class="lab-texto" data-i18n-html="lab-hakuna"><strong>Webs para comunidades</strong> · Hakuna (grupos por ciudad) y Rezar en gerundio</span><a class="lab-link" href="https://github.com/Fedes10/HakunaGroupsLinks" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></li>
-          <li><span class="lab-fecha">2025</span><span class="lab-texto" data-i18n-html="lab-albero"><strong>Turnos Caseta El Albero</strong> · los turnos de una caseta de la Feria de Córdoba</span><a class="lab-link" href="https://github.com/Fedes10/Turnos-Caseta-Albero" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></li>
-        </ul>
-      </div>
-
-      <!-- Galería de imágenes de proyectos -->
-      <div class="img-slideshow-section reveal-up galeria-proyectos">
-        <h3 class="slideshow-title"><i class="fas fa-images" aria-hidden="true"></i> <span data-i18n="gallery-projects">Galería de proyectos</span></h3>
-        <div class="img-slideshow">
-          <div class="imgss-track" id="trackProjects">
-            <img src="Proyectos/el-regreso.webp" alt="El Regreso" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/faiten.webp" alt="Faiten" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/genesis.webp" alt="Génesis" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/coro-esperanza.webp" alt="Coro Joven Esperanza" data-i18n-attr="alt:p-coro-titulo" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/sevilla-2027.webp" alt="Encuentro Mundial Sevilla 2027" data-i18n-attr="alt:p-sevilla-titulo" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/app-guadalupe-2026.webp" alt="App de Guadalupe" data-i18n-attr="alt:p-guadalupe-titulo" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/logo-f10.webp" alt="F10" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/server1.jpg" alt="Servidor" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/metasploit.png" alt="Metasploit" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/metasploit2.png" alt="Metasploit 2" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/pfsense.webp" alt="pfSense" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/cisco.png" alt="Cisco" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/WebCleverFactu.webp" alt="CleverFactu" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/pantallamonitor2.jpeg" alt="Pantalla monitor 2" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/pantallamonitor1.jpeg" alt="Pantalla monitor 1" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/saborescordobeses.webp" alt="Sabores Cordobeses" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/LogoSaboresCordobeses.png" alt="Logo de Sabores Cordobeses" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/saborescordobeses1.png" alt="Sabores Cordobeses 1" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/arduino.webp" alt="Arduino" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/web1.png" alt="Web 1" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/web2.png" alt="Web 2" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/web3.png" alt="Web 3" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/web4.png" alt="Web 4" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/web6.webp" alt="Web 6" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/web7.png" alt="Web 7" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/gnuhealth.png" alt="GNU Health" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/dj1.jpg" alt="DJ 1" class="imgss-slide" loading="lazy">
-            <img src="Proyectos/dj2.jpg" alt="DJ 2" class="imgss-slide" loading="lazy">
-          </div>
-          <button type="button" class="imgss-btn imgss-prev" data-i18n-attr="aria-label:galeria-anterior" aria-label="Imagen anterior"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
-          <button type="button" class="imgss-btn imgss-next" data-i18n-attr="aria-label:galeria-siguiente" aria-label="Imagen siguiente"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
-          <div class="imgss-dots" id="dotsProjects"></div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-
-  <!-- ========== 02 · SERVICIOS ========== -->
-  <section class="section section-alt" id="servicios">
-    <div class="container">
-      <div class="section-header reveal-up">
-        <div class="section-num" aria-hidden="true">02</div>
-        <span class="section-label" data-i18n="s04-label">Servicios</span>
-        <h2 class="section-title" data-i18n="s04-title">Lo que puedo hacer por ti</h2>
-        <p class="section-intro" data-i18n="serv-intro">Desarrollo de aplicaciones multiplataforma, páginas web y servidores para negocios, asociaciones y particulares, en Córdoba y en remoto. Presupuesto cerrado y por escrito, sin sorpresas.</p>
-      </div>
-
-      <div class="serv-grid">
-        <article class="serv-card reveal-up">
-          <div class="serv-icono"><i class="fas fa-mobile-screen-button" aria-hidden="true"></i></div>
-          <h3 data-i18n="serv1-t">Apps multiplataforma</h3>
-          <p data-i18n="serv1-d">Una app para tu negocio, asociación o evento, en Android, en la web y en Windows con el mismo código (Flutter). También se instala en iPhone como app web, y lleva un panel para que publiques tú.</p>
-          <p class="serv-precio" data-i18n-html="serv1-precio">De 0 € a unos 1.200 €, según el caso</p>
-        </article>
-        <article class="serv-card reveal-up delay-1">
-          <div class="serv-icono"><i class="fas fa-globe" aria-hidden="true"></i></div>
-          <h3 data-i18n="serv2-t">Webs profesionales</h3>
-          <p data-i18n="serv2-d">Webs rápidas, adaptadas al móvil, en uno o varios idiomas y preparadas para Google. Desde una página de presentación hasta un WordPress completo que gestionas tú.</p>
-          <p class="serv-precio" data-i18n-html="serv2-precio">De 0 € a unos 200 € por una web sencilla de hasta 5 páginas</p>
-        </article>
-        <article class="serv-card reveal-up delay-2">
-          <div class="serv-icono"><i class="fas fa-server" aria-hidden="true"></i></div>
-          <h3 data-i18n="serv3-t">Servidores y alojamiento</h3>
-          <p data-i18n="serv3-d">Tu propio servidor (VPS) con Docker y Cloudflare, sin puertos abiertos, con copias de seguridad cifradas y con tu dominio y tu correo bien configurados.</p>
-          <p class="serv-precio" data-i18n-html="serv3-precio">De 0 € a unos 50 € por montarlo y protegerlo. El alquiler del servidor va aparte, desde unos 9 € al mes.</p>
-        </article>
-        <article class="serv-card reveal-up">
-          <div class="serv-icono"><i class="fas fa-right-left" aria-hidden="true"></i></div>
-          <h3 data-i18n="serv4-t">Migraciones</h3>
-          <p data-i18n="serv4-d">Paso tu web o tu blog (WordPress, Blogger…) a un alojamiento propio sin perder entradas, fotos ni posicionamiento.</p>
-          <p class="serv-precio" data-i18n-html="serv4-precio">De 0 € a unos 100 €, según el caso</p>
-        </article>
-        <article class="serv-card reveal-up delay-1">
-          <div class="serv-icono"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
-          <h3 data-i18n="serv5-t">Seguridad y mantenimiento</h3>
-          <p data-i18n="serv5-d">Reviso y protejo lo que ya tienes con actualizaciones, cabeceras de seguridad, copias que de verdad se pueden restaurar y avisos si algo se cae.</p>
-          <p class="serv-precio" data-i18n-html="serv5-precio">De 0 € a unos 20 €, según el caso</p>
-        </article>
-        <article class="serv-card reveal-up delay-2">
-          <div class="serv-icono"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i></div>
-          <h3 data-i18n="serv6-t">Soporte técnico</h3>
-          <p data-i18n="serv6-d">Ordenadores, redes e incidencias, en persona en Córdoba o en remoto. Instalación, reparación, puesta a punto y asesoramiento.</p>
-          <p class="serv-precio" data-i18n-html="serv6-precio">De 0 € a unos 20 €, según el caso</p>
-        </article>
-      </div>
-      <p class="serv-nota reveal-up" data-i18n="serv-nota">Son precios aproximados: cada caso es distinto, y unos salen por menos y otros por más. Cada proyecto lleva su presupuesto cerrado y por escrito, con lo que incluye y los plazos, y sin compromiso.</p>
-
-    </div>
-  </section>
-
-
-  <!-- ========== 03 · CÓMO TRABAJO ========== -->
-  <section class="section" id="como-trabajo">
-    <div class="container">
-      <div class="section-header reveal-up">
-        <div class="section-num" aria-hidden="true">03</div>
-        <span class="section-label" data-i18n="s-como-label">Cómo trabajo</span>
-        <h2 class="section-title" data-i18n="s-como-title">Sin sorpresas, de principio a fin</h2>
-      </div>
-      <!-- Preguntas frecuentes: las mismas van como FAQPage en los datos estructurados -->
-      <div class="faq reveal-up">
-        <h3 class="faq-titulo" data-i18n="faq-titulo">Preguntas frecuentes</h3>
-        <details class="faq-item">
-          <summary data-i18n="faq1-p">¿Qué es una app multiplataforma?</summary>
-          <p data-i18n="faq1-r">Es una app que se programa una sola vez y funciona en Android, en la web y en Windows. La hago con Flutter, de Google. Así cuesta menos y tiene lo mismo en todos los dispositivos.</p>
-        </details>
-        <details class="faq-item">
-          <summary data-i18n="faq2-p">¿Puedes hacer una app que funcione en iPhone?</summary>
-          <p data-i18n="faq2-r">Sí. Se instala desde Safari como una app web y queda en la pantalla de inicio como cualquier otra. Si además tiene que estar en la App Store, lo vemos en el presupuesto.</p>
-        </details>
-        <details class="faq-item">
-          <summary data-i18n="faq3-p">¿Cuánto cuesta y cuánto tarda?</summary>
-          <p data-i18n="faq3-r">Depende de cada caso. Para que te hagas una idea, una web sencilla va de 0 € a unos 200 €, montar tu servidor de 0 € a unos 50 € y una app de 0 € a unos 1.200 €; unos proyectos salen por menos y otros por más. Te hago un presupuesto cerrado y por escrito, con los plazos. La primera conversación es gratis.</p>
-        </details>
-        <details class="faq-item">
-          <summary data-i18n="faq4-p">¿Trabajas solo en Córdoba?</summary>
-          <p data-i18n="faq4-r">No. En Córdoba puedo ir en persona, y en remoto trabajo para cualquier sitio de España o de fuera, en español o en inglés.</p>
-        </details>
-        <details class="faq-item">
-          <summary data-i18n="faq5-p">¿Te encargas también del servidor, el dominio y el mantenimiento?</summary>
-          <p data-i18n="faq5-r">Sí. Monto el servidor, configuro tu dominio y tu correo y dejo copias de seguridad. Si quieres, también me encargo del mantenimiento.</p>
-        </details>
-      </div>
-
-      <div class="serv-cta reveal-up">
-        <div class="serv-cta-texto">
-          <h3 data-i18n="serv-cta-titulo">¿Tienes un proyecto en mente?</h3>
-          <p data-i18n="serv-cta-texto">Cuéntamelo y te preparo un presupuesto sin compromiso.</p>
-        </div>
-        <div class="serv-cta-acciones">
-          <a class="btn-primary" href="mailto:fedestalgat@gmail.com?subject=Presupuesto%20desde%20fedes10.com" data-i18n-attr="href:serv-cta-mailto"><i class="fas fa-paper-plane" aria-hidden="true"></i> <span data-i18n="serv-cta-btn">Pedir presupuesto</span></a>
-          <a class="serv-cta-link" href="https://linkedin.com/in/fedes10/" target="_blank" rel="noopener"><i class="fab fa-linkedin" aria-hidden="true"></i> <span data-i18n="serv-cta-link">o escríbeme por LinkedIn</span></a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ========== 04 · SOBRE MÍ ========== -->
-  <section class="section section-alt" id="sobre-mi">
-    <div class="container">
-      <div class="section-header reveal-up">
-        <div class="section-num" aria-hidden="true">04</div>
         <span class="section-label" data-i18n="s01-label">Sobre mí</span>
         <h2 class="section-title" data-i18n="s01-title">Quién soy</h2>
       </div>
@@ -938,9 +527,14 @@ SEGURIDAD:
         </div>
         <div class="about-text reveal-right">
           <p class="about-lead" data-i18n-html="about-lead">Soy <strong>Federico Lora</strong> (Fedes10), Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR), y trabajo como <strong>desarrollador full stack y director de proyectos en CleverByte Consulting</strong>, en Córdoba, donde llevo varios proyectos a la vez, como <strong>Cleo AI</strong>, que desarrollé entero, y <strong>Turyos</strong>, que ahora dirijo. Por las tardes termino el <strong>Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)</strong>.</p>
+            <details class="plegable plegable-texto" data-uso="sobre-mi">
+          <summary><span data-i18n="leer-mas">Leer más sobre mí</span></summary>
+          <div class="plegable-dentro">
           <p data-i18n-html="about-p2">Me muevo entre dos mundos que se complementan. Por un lado, los <strong>sistemas</strong>, con la administración de servidores Linux y Windows, redes, hardware, ciberseguridad, bases de datos y soporte técnico. Por otro, el <strong>desarrollo</strong>, con aplicaciones multiplataforma en <strong>Flutter</strong> para Android, web y Windows, webs, y los servidores donde viven, con Docker, PostgreSQL y Cloudflare. Mi punto fuerte es el <strong>frontend</strong>, aunque soy full stack y me encargo de todo.</p>
           <p data-i18n-html="about-p3">En departamentos IT como los del <strong>Hospital Cruz Roja</strong> y <strong>Magtel</strong> he administrado servidores, resuelto incidencias, reparado y mantenido equipos y desplegado servicios. También he implantado y gestionado plataformas como Dolibarr en Docker, Odoo, WordPress, Bizagi, GLPI, GNU Health y Tryton, Synology, Webmin e IIS en Windows Server.</p>
           <p data-i18n-html="about-p4">Desde febrero de 2026 estoy llevando a producción proyectos propios y para clientes. Ya entregué la <strong>App de Guadalupe</strong> para la peregrinación de 2026 y la del <strong>Coro Joven Esperanza</strong>, y ahora mismo sigo con la web de la <strong>Asociación Socio-Cultural Génesis</strong>, la app y la web del Encuentro Mundial de Sevilla 2027 del <strong>Organismo Mundial de Cursillos de Cristiandad</strong> y <strong>Faiten</strong>, mi proyecto personal más grande. El Erasmus+ en Lituania me enseñó a trabajar en entornos internacionales, y me apasionan tanto los sistemas, las redes y el hardware como crear aplicaciones. Me implico en cada proyecto, aprendo rápido y doy siempre el máximo en cada tarea.<br><br>La frase que mejor me define es <em class="frase-verde">«La excelencia no es un acto, sino un hábito»</em>.</p>
+          </div>
+        </details>
           <div class="about-stats">
             <div class="stat-item"><span class="stat-number">3</span><span class="stat-label" data-i18n="stat-titulaciones">Titulaciones</span></div>
             <div class="stat-item"><span class="stat-number">4</span><span class="stat-label" data-i18n="stat-empresas">Empresas</span></div>
@@ -953,11 +547,10 @@ SEGURIDAD:
   </section>
 
 
-  <!-- ========== 05 · EXPERIENCIA ========== -->
-  <section class="section" id="experiencia">
+    <!-- experiencia -->
+    <section class="section" id="experiencia">
     <div class="container">
       <div class="section-header reveal-up">
-        <div class="section-num" aria-hidden="true">05</div>
         <span class="section-label" data-i18n="s02-label">Experiencia</span>
         <h2 class="section-title" data-i18n="s02-title">Trayectoria profesional</h2>
       </div>
@@ -1038,7 +631,7 @@ SEGURIDAD:
             <div class="tl-line"></div>
           </div>
           <div class="timeline-dot"><i class="fas fa-hospital" aria-hidden="true"></i></div>
-          <a href="https://hospitalcruzrojacordoba.es/" target="_blank" rel="noopener" class="timeline-card tl-card-past">
+          <article class="timeline-card tl-card-past">
             <div class="tl-header">
               <div class="tl-company-block">
                 <div class="tl-logo-wrap">
@@ -1047,11 +640,14 @@ SEGURIDAD:
                 </div>
                 <div>
                   <h3 data-i18n="tl2-role">Técnico informático en el departamento de Informática</h3>
-                  <span class="tl-company-name" data-i18n="tl2-company">Hospital Cruz Roja, Córdoba</span>
+                  <a class="tl-company-name tl-empresa-enlace" href="https://hospitalcruzrojacordoba.es/" target="_blank" rel="noopener"><span data-i18n="tl2-company">Hospital Cruz Roja, Córdoba</span> <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
                 </div>
               </div>
               <span class="tl-badge" data-i18n="tl2-badge">Prácticas ASIR · 2025</span>
             </div>
+            <details class="plegable plegable-tarea" data-uso="experiencia-tl2">
+          <summary><span data-i18n="tl-que-hacia">Qué hacía</span></summary>
+          <div class="plegable-dentro">
             <ul class="tl-tasks">
               <li><i class="fas fa-check-circle" aria-hidden="true"></i><span data-i18n="tl2-task1">Instalación y configuración de sistemas operativos</span></li>
               <li><i class="fas fa-check-circle" aria-hidden="true"></i><span data-i18n="tl2-task2">Resolución de incidencias en un entorno hospitalario crítico</span></li>
@@ -1059,7 +655,9 @@ SEGURIDAD:
               <li><i class="fas fa-check-circle" aria-hidden="true"></i><span data-i18n="tl2-task4">Soporte técnico y configuración de software</span></li>
             </ul>
             <div class="tl-tags"><span>OS</span><span>Support</span><span>Maintenance</span><span>Networking</span></div>
-          </a>
+          </div>
+        </details>
+          </article>
         </div>
 
         <!-- Magtel -->
@@ -1068,7 +666,7 @@ SEGURIDAD:
             <div class="tl-line"></div>
           </div>
           <div class="timeline-dot"><i class="fas fa-server" aria-hidden="true"></i></div>
-          <a href="https://magtel.es/" target="_blank" rel="noopener" class="timeline-card tl-card-past">
+          <article class="timeline-card tl-card-past">
             <div class="tl-header">
               <div class="tl-company-block">
                 <div class="tl-logo-wrap">
@@ -1077,11 +675,14 @@ SEGURIDAD:
                 </div>
                 <div>
                   <h3 data-i18n="tl3-role">Técnico informático en el departamento de TI</h3>
-                  <span class="tl-company-name" data-i18n="tl3-company">Magtel, Córdoba</span>
+                  <a class="tl-company-name tl-empresa-enlace" href="https://magtel.es/" target="_blank" rel="noopener"><span data-i18n="tl3-company">Magtel, Córdoba</span> <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
                 </div>
               </div>
               <span class="tl-badge" data-i18n="tl3-badge">Prácticas SMR · 2023</span>
             </div>
+            <details class="plegable plegable-tarea" data-uso="experiencia-tl3">
+          <summary><span data-i18n="tl-que-hacia">Qué hacía</span></summary>
+          <div class="plegable-dentro">
             <ul class="tl-tasks">
               <li><i class="fas fa-check-circle" aria-hidden="true"></i><span data-i18n="tl3-task1">Resolución de incidencias y soporte técnico a usuarios</span></li>
               <li><i class="fas fa-check-circle" aria-hidden="true"></i><span data-i18n="tl3-task2">Administración y mantenimiento de sistemas</span></li>
@@ -1089,7 +690,9 @@ SEGURIDAD:
               <li><i class="fas fa-check-circle" aria-hidden="true"></i><span data-i18n="tl3-task4">Formación en modelado de procesos con Bizagi Modeler Studio</span></li>
             </ul>
             <div class="tl-tags"><span>Tech Support</span><span>Systems</span><span>Bizagi</span><span>Hardware</span></div>
-          </a>
+          </div>
+        </details>
+          </article>
         </div>
 
         <!-- Erasmus+ -->
@@ -1098,7 +701,7 @@ SEGURIDAD:
             <div class="tl-line"></div>
           </div>
           <div class="timeline-dot erasmus-dot"><i class="fas fa-globe-europe" aria-hidden="true"></i></div>
-          <a href="https://emtoservis.lt/" target="_blank" rel="noopener" class="timeline-card tl-card-past timeline-card-special">
+          <article class="timeline-card tl-card-past timeline-card-special">
             <div class="tl-header">
               <div class="tl-company-block">
                 <div class="tl-logo-wrap">
@@ -1107,14 +710,19 @@ SEGURIDAD:
                 </div>
                 <div>
                   <h3 data-i18n="tl4-role">Técnico IT en prácticas de Erasmus+</h3>
-                  <span class="tl-company-name" data-i18n="tl4-company">Emtoservis, Vilna, Lituania</span>
+                  <a class="tl-company-name tl-empresa-enlace" href="https://emtoservis.lt/" target="_blank" rel="noopener"><span data-i18n="tl4-company">Emtoservis, Vilna, Lituania</span> <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
                 </div>
               </div>
               <span class="tl-badge tl-badge-special" data-i18n="tl4-badge">Jun – Jul 2022</span>
             </div>
+            <details class="plegable plegable-tarea" data-uso="experiencia-tl4">
+          <summary><span data-i18n="tl-que-hacia">Qué hacía</span></summary>
+          <div class="plegable-dentro">
             <p class="tl-description" data-i18n="tl4-desc">Participación en el programa europeo Erasmus+ como técnico informático en un entorno multicultural. Reforzó mis habilidades técnicas, mi capacidad de adaptación y mi nivel de inglés.</p>
             <div class="tl-tags"><span>Erasmus+</span><span>International</span><span>English</span><span>Adaptability</span></div>
-          </a>
+          </div>
+        </details>
+          </article>
         </div>
 
       </div>
@@ -1122,11 +730,10 @@ SEGURIDAD:
   </section>
 
 
-  <!-- ========== 06 · HABILIDADES ========== -->
-  <section class="section section-alt" id="habilidades">
+    <!-- habilidades -->
+    <section class="section" id="habilidades">
     <div class="container">
       <div class="section-header reveal-up">
-        <div class="section-num" aria-hidden="true">06</div>
         <span class="section-label" data-i18n="s05-label">Habilidades</span>
         <h2 class="section-title" data-i18n="s05-title">Stack técnico</h2>
       </div>
@@ -1261,11 +868,10 @@ SEGURIDAD:
   </section>
 
 
-  <!-- ========== 07 · FORMACIÓN ========== -->
-  <section class="section" id="formacion">
+    <!-- formacion -->
+    <section class="section" id="formacion">
     <div class="container">
       <div class="section-header reveal-up">
-        <div class="section-num" aria-hidden="true">07</div>
         <span class="section-label" data-i18n="s06-label">Formación</span>
         <h2 class="section-title" data-i18n="s06-title">Formación académica</h2>
       </div>
@@ -1313,11 +919,10 @@ SEGURIDAD:
   </section>
 
 
-  <!-- ========== 08 · LOGROS ========== -->
-  <section class="section section-alt" id="logros">
+    <!-- logros -->
+    <section class="section" id="logros">
     <div class="container">
       <div class="section-header reveal-up">
-        <div class="section-num" aria-hidden="true">08</div>
         <span class="section-label" data-i18n="s07-label">Logros</span>
         <h2 class="section-title" data-i18n="s07-title">Reconocimientos y logros</h2>
       </div>
@@ -1401,8 +1006,10 @@ SEGURIDAD:
       </div>
 
       <!-- Galería de imágenes de logros -->
-      <div class="img-slideshow-section reveal-up">
-        <h3 class="slideshow-title"><i class="fas fa-images" aria-hidden="true"></i> <span data-i18n="gallery-logros">Galería de logros</span></h3>
+      <details class="plegable plegable-galeria" data-uso="galeria-logros">
+          <summary><i class="fas fa-images" aria-hidden="true"></i> <span data-i18n="gallery-logros">Galería de logros</span></summary>
+          <div class="plegable-dentro">
+
         <div class="img-slideshow">
           <div class="imgss-track" id="trackLogros">
             <img src="Logros/andalucia-skills-collage.webp" alt="Andalucía Skills" class="imgss-slide" loading="lazy">
@@ -1432,20 +1039,550 @@ SEGURIDAD:
           <button type="button" class="imgss-btn imgss-next" data-i18n-attr="aria-label:galeria-siguiente" aria-label="Imagen siguiente"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
           <div class="imgss-dots" id="dotsLogros"></div>
         </div>
+          </div>
+        </details>
+      </div>
+    </section>
+  </div>
+
+
+  <!-- ========== PARTE 2 · F10 ========== -->
+  <div class="parte parte-f10" data-parte="f10">
+    <header class="parte-cabeza parte-cabeza-f10 hero-comercial" id="f10">
+      <div class="hero-grid">
+        <div class="hero-texto">
+          <p class="parte-marca"><img src="Imagenes/logo-f10-192.png" alt="" width="44" height="44" loading="lazy" /> <span>F10</span></p>
+          <h2 class="hero-titulo"><span class="hero-promesa" data-i18n-html="parte-f10-titulo">Hago apps y webs <em>a medida</em></span></h2>
+          <p class="hero-lead" data-i18n-html="hero-lead">Rápidas, seguras y fáciles de usar. Me encargo de todo, desde el diseño hasta la configuración del servidor.</p>
+          <p class="hero-cierre"><strong data-i18n="hero-cierre1">Siete proyectos ya funcionando</strong><span data-i18n="hero-cierre2">El tuyo puede ser el siguiente.</span></p>
+          <div class="hero-cta">
+            <a href="#contacto" class="btn-primary"><span data-i18n="hero-btn-contacto">Cuéntame tu proyecto</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            <a href="#emprender" class="btn-outline btn-emprender"><i class="fas fa-handshake" aria-hidden="true"></i> <span data-i18n="hero-btn-emprender">Emprender juntos</span></a>
+          </div>
+          <p class="hero-disponible"><span class="disponible-punto"></span><span data-i18n="hero-badge">Disponible para nuevos proyectos</span></p>
+          <ul class="hero-pruebas reveal-up delay-4">
+          <li><i class="fas fa-layer-group" aria-hidden="true"></i><span data-i18n="hero-prueba1">App, web y servidor</span></li>
+          <li><i class="fas fa-euro-sign" aria-hidden="true"></i><span data-i18n="hero-prueba2">Webs de 0 € a unos 200 €</span></li>
+          <li><i class="fas fa-file-signature" aria-hidden="true"></i><span data-i18n="hero-prueba3">Presupuesto cerrado y sin compromiso</span></li>
+        </ul>
+        </div>
+        <div class="hero-escaparate reveal-right delay-2" aria-hidden="true">
+        <figure class="escaparate-pieza escaparate-1"><img src="Proyectos/app-guadalupe-2026.webp" alt="" width="960" height="600" /></figure>
+        <figure class="escaparate-pieza escaparate-2"><img src="Proyectos/faiten.webp" alt="" width="960" height="600" /></figure>
+        <figure class="escaparate-pieza escaparate-3 proj-media-icono proj-media-omcc">
+          <i class="fas fa-earth-europe"></i>
+          <span class="proj-media-texto">OMCC</span>
+          <span class="escaparate-privado"><i class="fas fa-lock"></i><span data-i18n="hero-privado">Proyecto privado</span></span>
+        </figure>
+        <p class="escaparate-pie"><span class="sello-punto"></span><span data-i18n="hero-sello">Guadalupe 2026 y Faiten, ya funcionando</span></p>
+      </div>
+      </div>
+    </header>
+
+    <nav class="parte-indice" data-i18n-attr="aria-label:indice-f10" aria-label="Apartados de F10">
+      <div class="parte-indice-dentro">
+        <a href="#proyectos" data-section="proyectos"><span data-i18n="nav-proyectos">Proyectos</span></a>
+        <a href="#servicios" data-section="servicios"><span data-i18n="nav-servicios">Servicios</span></a>
+        <a href="#por-que" data-section="por-que"><span data-i18n="met-label">Por qué conmigo</span></a>
+        <a href="#como-trabajo" data-section="como-trabajo"><span data-i18n="nav-como-trabajo">Cómo trabajo</span></a>
+        <a href="#emprender" data-section="emprender"><span data-i18n="s10-label">Emprender</span></a>
+      </div>
+    </nav>
+
+    <!-- proyectos -->
+    <section class="section" id="proyectos">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label" data-i18n="s03-label">Proyectos</span>
+        <h2 class="section-title" data-i18n="s03-title">Trabajos reales, en producción</h2>
+        <p class="section-intro" data-i18n="proj-intro">Proyectos reales: para clientes, en el trabajo y por mi cuenta. La mayoría están en producción y los puedes abrir.</p>
+      </div>
+
+      <!-- Filtros: cada tarjeta dice a qué grupos pertenece en data-cat -->
+      <div class="proj-filtros reveal-up" role="group" data-i18n-attr="aria-label:filtro-grupo" aria-label="Filtrar proyectos">
+        <button type="button" class="proj-filtro activo" data-filtro="todos" aria-pressed="true" data-i18n="filtro-todos">Todos</button>
+        <button type="button" class="proj-filtro" data-filtro="cliente" aria-pressed="false" data-i18n="filtro-clientes">Clientes</button>
+        <button type="button" class="proj-filtro" data-filtro="app" aria-pressed="false" data-i18n="filtro-apps">Apps</button>
+        <button type="button" class="proj-filtro" data-filtro="web" aria-pressed="false" data-i18n="filtro-webs">Webs</button>
+        <button type="button" class="proj-filtro" data-filtro="servidor" aria-pressed="false" data-i18n="filtro-servidores">Servidores</button>
+      </div>
+
+      <div class="proj-grid" id="projGrid">
+
+        <!-- Coro Joven Esperanza -->
+        <article class="proj-card reveal-up" id="p-coro" data-cat="cliente app web servidor">
+          <div class="proj-media proj-media-claro">
+            <img src="Proyectos/coro-esperanza.webp" alt="Coro Joven Esperanza" data-i18n-attr="alt:p-coro-titulo" width="960" height="600" loading="lazy" />
+            <div class="proj-badges"><span class="badge badge-cliente" data-i18n="tipo-cliente">Cliente</span><span class="badge badge-vivo" data-i18n="estado-produccion">En producción</span></div>
+          </div>
+          <div class="proj-content">
+            <span class="proj-fecha" data-i18n="p-coro-fecha">Nov 2026 – hoy</span>
+            <h3 class="proj-titulo" data-i18n="p-coro-titulo">Coro Joven Esperanza</h3>
+            <p class="proj-sub" data-i18n="p-coro-sub">Web y app del coro de una parroquia</p>
+            <details class="proj-detalle" data-uso="proyecto-coro"><summary data-i18n="proj-detalle">Saber más</summary><p class="proj-desc" data-i18n="p-coro-desc">La web y la app del coro joven de una parroquia de Córdoba: canciones con letra, acordes y audios para cantar con el móvil en la mano, la agenda de misas y ensayos, avisos y una web de presentación para bodas y celebraciones. Funciona sin conexión, con panel de administración, notificaciones y estadísticas de uso sin guardar IP. Un proyecto sin coste.</p></details>
+            <ul class="proj-tags"><li>Flutter</li><li>PWA</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker</li><li>Cloudflare</li></ul>
+            <div class="proj-links">
+              <a href="https://coro.parroquiaesperanza.es/" target="_blank" rel="noopener" class="proj-link"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i><span data-i18n="proj-abrir-app">Abrir la app</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- App de Guadalupe -->
+        <article class="proj-card reveal-up" id="p-guadalupe" data-cat="cliente app">
+          <div class="proj-media proj-media-claro">
+            <img src="Proyectos/app-guadalupe-2026.webp" alt="App de Guadalupe" data-i18n-attr="alt:p-guadalupe-titulo" width="690" height="431" loading="lazy" />
+            <div class="proj-badges"><span class="badge badge-cliente" data-i18n="tipo-cliente">Cliente</span><span class="badge badge-vivo" data-i18n="estado-produccion">En producción</span></div>
+          </div>
+          <div class="proj-content">
+            <span class="proj-fecha" data-i18n="p-guadalupe-fecha">Sep – Oct 2026</span>
+            <h3 class="proj-titulo" data-i18n="p-guadalupe-titulo">App de Guadalupe</h3>
+            <p class="proj-sub" data-i18n="p-guadalupe-sub">Peregrinación 2026 · móvil y web</p>
+            <details class="proj-detalle" data-uso="proyecto-guadalupe"><summary data-i18n="proj-detalle">Saber más</summary><p class="proj-desc" data-i18n="p-guadalupe-desc">La app oficial de la peregrinación a Guadalupe 2026: cuenta atrás, el programa día a día, qué llevar y dónde se duerme, las catequesis y los cantos y la oración de cada día (con el rosario guiado), en el móvil y en la web, y sin conexión. API en FastAPI con panel de administración y PostgreSQL.</p></details>
+            <ul class="proj-tags"><li>Flutter</li><li>PWA</li><li>Android</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker</li><li>Cloudflare</li></ul>
+            <div class="proj-links">
+              <a href="https://guadalupe2026.duckdns.org/" target="_blank" rel="noopener" class="proj-link"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i><span data-i18n="proj-abrir-app">Abrir la app</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Asociación Génesis -->
+        <article class="proj-card reveal-up delay-1" id="p-genesis" data-cat="cliente web servidor">
+          <div class="proj-media proj-media-claro">
+            <img src="Proyectos/genesis.webp" alt="Génesis" width="960" height="600" loading="lazy" />
+            <div class="proj-badges"><span class="badge badge-cliente" data-i18n="tipo-cliente">Cliente</span><span class="badge badge-vivo" data-i18n="estado-produccion">En producción</span></div>
+          </div>
+          <div class="proj-content">
+            <span class="proj-fecha" data-i18n="p-genesis-fecha">Sep 2026 – hoy</span>
+            <h3 class="proj-titulo" data-i18n="p-genesis-titulo">Asociación Génesis</h3>
+            <p class="proj-sub" data-i18n="p-genesis-sub">Web en WordPress a medida</p>
+            <details class="proj-detalle" data-uso="proyecto-genesis"><summary data-i18n="proj-detalle">Saber más</summary><p class="proj-desc" data-i18n="p-genesis-desc">La web de una asociación cultural de Córdoba con un tema de WordPress hecho a medida (modo oscuro, junta directiva, recetas y álbum), en Docker endurecido y con copias diarias cifradas. En curso: migrar su blog de Blogger, con 261 entradas.</p></details>
+            <ul class="proj-tags"><li>WordPress</li><li>PHP</li><li>MariaDB</li><li>Docker</li><li>Cloudflare</li></ul>
+            <div class="proj-links">
+              <a href="https://genesis.fedes10.com/" target="_blank" rel="noopener" class="proj-link"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i><span data-i18n="proj-ver-web">Ver web</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Cursillos de Cristiandad (OMCC) -->
+        <article class="proj-card reveal-up delay-2" id="p-omcc" data-mas data-cat="cliente app servidor">
+          <div class="proj-media proj-media-icono proj-media-omcc" aria-hidden="true">
+            <i class="fas fa-earth-europe"></i>
+            <span class="proj-media-texto">OMCC</span>
+            <div class="proj-badges"><span class="badge badge-cliente" data-i18n="tipo-cliente">Cliente</span><span class="badge badge-obra" data-i18n="estado-desarrollo">En desarrollo</span></div>
+          </div>
+          <div class="proj-content">
+            <span class="proj-fecha" data-i18n="p-omcc-fecha">Sep 2026 – hoy</span>
+            <h3 class="proj-titulo" data-i18n="p-omcc-titulo">Cursillos de Cristiandad</h3>
+            <p class="proj-sub" data-i18n="p-omcc-sub">App internacional · español e inglés</p>
+            <details class="proj-detalle" data-uso="proyecto-omcc"><summary data-i18n="proj-detalle">Saber más</summary><p class="proj-desc" data-i18n="p-omcc-desc">La aplicación del Organismo Mundial de Cursillos de Cristiandad (OMCC): instalable en el móvil, en español e inglés y con un panel para que el propio movimiento publique. Incluye preparar y proteger su servidor.</p></details>
+            <ul class="proj-tags"><li>Flutter</li><li>Python</li><li>PostgreSQL</li><li>Docker</li><li>VPS</li></ul>
+            <div class="proj-links">
+              <span class="proj-link proj-link-off"><i class="fas fa-lock" aria-hidden="true"></i><span data-i18n="proj-privado">Código privado</span></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Web del Encuentro Mundial de Cursillos, Sevilla 2027 -->
+        <article class="proj-card reveal-up delay-1" id="p-sevilla" data-cat="cliente web servidor">
+          <div class="proj-media proj-media-claro">
+            <img src="Proyectos/sevilla-2027.webp" alt="Encuentro Mundial Sevilla 2027" data-i18n-attr="alt:p-sevilla-titulo" width="960" height="600" loading="lazy" />
+            <div class="proj-badges"><span class="badge badge-cliente" data-i18n="tipo-cliente">Cliente</span><span class="badge badge-vivo" data-i18n="estado-produccion">En producción</span></div>
+          </div>
+          <div class="proj-content">
+            <span class="proj-fecha" data-i18n="p-sevilla-fecha">Oct 2026 – hoy</span>
+            <h3 class="proj-titulo" data-i18n="p-sevilla-titulo">Encuentro Mundial Sevilla 2027</h3>
+            <p class="proj-sub" data-i18n="p-sevilla-sub">Web oficial bilingüe con área privada</p>
+            <details class="proj-detalle" data-uso="proyecto-sevilla"><summary data-i18n="proj-detalle">Saber más</summary><p class="proj-desc" data-i18n="p-sevilla-desc">La web oficial del X Encuentro Mundial de Cursillos de Cristiandad (Sevilla, abril de 2027), en español e inglés: noticias, programa y vídeos, pensada para un público mayor, con un botón para agrandar toda la letra. La organización lo edita todo desde un área privada, con un editor tipo Word y los dos idiomas lado a lado. Estadísticas de visitas sin guardar IP.</p></details>
+            <ul class="proj-tags"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>nginx</li><li>Docker</li><li>Cloudflare</li></ul>
+            <div class="proj-links">
+              <a href="https://sevilla2027.omcc-cursillos.org/" target="_blank" rel="noopener" class="proj-link"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i><span data-i18n="proj-ver-web">Ver web</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- CleverFactu y Dolibarr -->
+        <article class="proj-card reveal-up" id="p-clever" data-mas data-cat="web servidor">
+          <div class="proj-media proj-media-claro">
+            <img src="Proyectos/WebCleverFactu.webp" alt="CleverFactu" width="1482" height="908" loading="lazy" />
+            <div class="proj-badges"><span class="badge badge-trabajo" data-i18n="tipo-trabajo">Trabajo</span></div>
+          </div>
+          <div class="proj-content">
+            <span class="proj-fecha" data-i18n="p-clever-fecha">Feb 2026</span>
+            <h3 class="proj-titulo" data-i18n="p-clever-titulo">CleverFactu y Dolibarr</h3>
+            <p class="proj-sub" data-i18n="p-clever-sub">Proyectos en CleverByte</p>
+            <details class="proj-detalle" data-uso="proyecto-clever"><summary data-i18n="proj-detalle">Saber más</summary><p class="proj-desc" data-i18n="p-clever-desc">Los formularios de registro y de prueba gratuita de la nueva web de CleverFactu, el ERP Dolibarr en Docker con PostgreSQL, con una herramienta para activar y desactivar sus módulos, y migraciones de servidores WordPress.</p></details>
+            <ul class="proj-tags"><li>Dolibarr</li><li>Docker</li><li>PostgreSQL</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>WordPress</li></ul>
+            <div class="proj-links">
+              <a href="https://www.cleverbyte.es/" target="_blank" rel="noopener" class="proj-link"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i><span data-i18n="proj-ver-web">Ver web</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Faiten -->
+        <article class="proj-card reveal-up delay-1" id="p-faiten" data-cat="app servidor">
+          <div class="proj-media">
+            <img src="Proyectos/faiten.webp" alt="Faiten" width="918" height="574" loading="lazy" />
+            <div class="proj-badges"><span class="badge badge-personal" data-i18n="tipo-personal">Personal</span><span class="badge badge-vivo" data-i18n="estado-produccion">En producción</span></div>
+          </div>
+          <div class="proj-content">
+            <span class="proj-fecha" data-i18n="p-faiten-fecha">Ago 2026 – hoy</span>
+            <h3 class="proj-titulo">Faiten</h3>
+            <p class="proj-sub" data-i18n="p-faiten-sub">App de inteligencia personal</p>
+            <details class="proj-detalle" data-uso="proyecto-faiten"><summary data-i18n="proj-detalle">Saber más</summary><p class="proj-desc" data-i18n="p-faiten-desc">Una capa de inteligencia personal para el móvil: conecta las fuentes de la vida digital de una persona, entiende lo que pasa en ellas y le dice qué merece su atención. App en Flutter para Android y web, panel de control propio y bot de Discord, con despliegue automático a mi VPS y vuelta atrás si algo falla.</p></details>
+            <ul class="proj-tags"><li>Flutter</li><li>Android</li><li>PostgreSQL</li><li>Docker</li><li>Python</li><li>React</li><li>TypeScript</li><li>Astro</li><li>GitHub Actions</li></ul>
+            <div class="proj-links">
+              <a href="https://faiten.fedes10.com/" target="_blank" rel="noopener" class="proj-link"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i><span data-i18n="proj-ver-web">Ver web</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- El Regreso -->
+        <article class="proj-card reveal-up delay-2" id="p-regreso" data-cat="web servidor">
+          <div class="proj-media">
+            <img src="Proyectos/el-regreso.webp" alt="El Regreso" width="960" height="600" loading="lazy" />
+            <div class="proj-badges"><span class="badge badge-personal" data-i18n="tipo-personal">Personal</span><span class="badge badge-vivo" data-i18n="estado-produccion">En producción</span></div>
+          </div>
+          <div class="proj-content">
+            <span class="proj-fecha" data-i18n="p-regreso-fecha">Ago – Sep 2026</span>
+            <h3 class="proj-titulo">El Regreso</h3>
+            <p class="proj-sub" data-i18n="p-regreso-sub">Servidor de Minecraft con mods</p>
+            <details class="proj-detalle" data-uso="proyecto-regreso"><summary data-i18n="proj-detalle">Saber más</summary><p class="proj-desc" data-i18n="p-regreso-desc">Servidor privado de Minecraft 1.21 con 44 mods: web pública con el estado en vivo, panel de administración con avisos push, lanzador propio en C# y cambios de recetas por datapack, sin que nadie tenga que actualizar nada.</p></details>
+            <ul class="proj-tags"><li>Linux</li><li>Docker</li><li>Caddy</li><li>Cloudflare</li><li>NeoForge</li><li>C#</li></ul>
+            <div class="proj-links">
+              <a href="https://mc.fedes10.com/" target="_blank" rel="noopener" class="proj-link"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i><span data-i18n="proj-ver-web">Ver web</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- fedes10.com -->
+        <article class="proj-card reveal-up" id="p-fedes10" data-mas data-cat="web servidor">
+          <div class="proj-media proj-media-icono proj-media-fedes10" aria-hidden="true">
+            <span class="proj-media-texto">fedes10<b>.com</b></span>
+            <div class="proj-badges"><span class="badge badge-personal" data-i18n="tipo-personal">Personal</span><span class="badge badge-vivo" data-i18n="estado-produccion">En producción</span></div>
+          </div>
+          <div class="proj-content">
+            <span class="proj-fecha" data-i18n="p-fedes10-fecha">2024 – hoy</span>
+            <h3 class="proj-titulo">fedes10.com</h3>
+            <p class="proj-sub" data-i18n="p-fedes10-sub">Esta web y su servidor</p>
+            <details class="proj-detalle" data-uso="proyecto-fedes10"><summary data-i18n="proj-detalle">Saber más</summary><p class="proj-desc" data-i18n="p-fedes10-desc">HTML, CSS y JavaScript puros, en dos idiomas y con modo claro y oscuro. La sirve un nginx sin root y de solo lectura detrás de un túnel de Cloudflare: cero puertos abiertos y una política de seguridad de contenido estricta.</p></details>
+            <ul class="proj-tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>nginx</li><li>Cloudflare</li></ul>
+            <div class="proj-links">
+              <a href="https://github.com/Fedes10/Fedes10" target="_blank" rel="noopener" class="proj-link"><i class="fab fa-github" aria-hidden="true"></i><span data-i18n="proj-ver-codigo">Ver código</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Remoto F10 -->
+        <article class="proj-card reveal-up delay-1" id="p-remoto" data-mas data-cat="app servidor">
+          <div class="proj-media">
+            <img src="Proyectos/remoto-f10.webp" alt="Remoto F10" width="960" height="600" loading="lazy" />
+            <div class="proj-badges"><span class="badge badge-personal" data-i18n="tipo-personal">Personal</span><span class="badge badge-obra" data-i18n="estado-pruebas">En pruebas</span></div>
+          </div>
+          <div class="proj-content">
+            <span class="proj-fecha" data-i18n="p-remoto-fecha">Sep 2026</span>
+            <h3 class="proj-titulo">Remoto F10</h3>
+            <p class="proj-sub" data-i18n="p-remoto-sub">Mi propio escritorio remoto</p>
+            <details class="proj-detalle" data-uso="proyecto-remoto"><summary data-i18n="proj-detalle">Saber más</summary><p class="proj-desc" data-i18n="p-remoto-desc">Mi sustituto de AnyDesk y TeamViewer: una red privada propia con WireGuard, escritorio remoto para el día a día y streaming de baja latencia para juegos y vídeo, con una app en Flutter que lo instala todo.</p></details>
+            <ul class="proj-tags"><li>WireGuard</li><li>VPN</li><li>Flutter</li><li>Docker</li></ul>
+            <div class="proj-links">
+              <span class="proj-link proj-link-off"><i class="fas fa-lock" aria-hidden="true"></i><span data-i18n="proj-privado">Código privado</span></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- DAM Fede -->
+        <article class="proj-card reveal-up delay-2" id="p-dam" data-mas data-cat="app">
+          <div class="proj-media proj-media-icono proj-media-dam" aria-hidden="true">
+            <i class="fas fa-graduation-cap"></i>
+            <span class="proj-media-texto">DAM <b>Fede</b></span>
+            <div class="proj-badges"><span class="badge badge-personal" data-i18n="tipo-personal">Personal</span></div>
+          </div>
+          <div class="proj-content">
+            <span class="proj-fecha" data-i18n="p-dam-fecha">Oct 2026</span>
+            <h3 class="proj-titulo">DAM Fede</h3>
+            <p class="proj-sub" data-i18n="p-dam-sub">App de escritorio para Windows</p>
+            <details class="proj-detalle" data-uso="proyecto-dam"><summary data-i18n="proj-detalle">Saber más</summary><p class="proj-desc" data-i18n="p-dam-desc">Organiza mi curso: entregas, horario, notas y calendario. Importa el calendario de Moodle y comprueba lo entregado, trae su propio instalador con actualizaciones y un widget flotante con la clase de ahora.</p></details>
+            <ul class="proj-tags"><li>Flutter</li><li>Windows</li><li>Moodle</li><li>iCalendar</li></ul>
+            <div class="proj-links">
+              <span class="proj-link proj-link-off"><i class="fas fa-lock" aria-hidden="true"></i><span data-i18n="proj-privado">Código privado</span></span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Solo con JavaScript: sin él se ven todos (script.js) -->
+        <p class="proj-mas"><button type="button" class="btn-outline" id="projMas" aria-controls="projGrid" aria-expanded="false" hidden><span data-i18n="proj-todos">Ver los once proyectos</span><span data-i18n="proj-menos" hidden>Ver menos proyectos</span></button></p>
+
+        <!-- Más del laboratorio: lo pequeño, en una lista -->
+      <details class="plegable plegable-lab" data-uso="laboratorio">
+          <summary><i class="fas fa-flask" aria-hidden="true"></i> <span data-i18n="lab-titulo">Más del laboratorio</span></summary>
+          <div class="plegable-dentro">
+            <ul class="lab-lista">
+          <li><span class="lab-fecha">Oct 2026</span><span class="lab-texto" data-i18n-html="lab-fs22"><strong>Fede Pack</strong> · mod de Farming Simulator 22 generado con Python, con modelos 3D propios (Blender) y scripts en Lua</span></li>
+          <li><span class="lab-fecha">Sep 2026</span><span class="lab-texto" data-i18n-html="lab-sai"><strong>Web SAI PC</strong> · panel local para vigilar el SAI de mi PC, con un servidor en Python</span></li>
+          <li><span class="lab-fecha">Sep 2026</span><span class="lab-texto" data-i18n-html="lab-cifrado"><strong>Cifrado de imágenes</strong> · herramienta en Python</span><a class="lab-link" href="https://github.com/Fedes10/Cifrado-Imagenes-Fede" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></li>
+          <li><span class="lab-fecha">Mar 2026</span><span class="lab-texto" data-i18n-html="lab-java"><strong>Apuntes de Java</strong> · web de apuntes para DAM</span><a class="lab-link" href="https://github.com/Fedes10/ApuntesJava-DAM" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></li>
+          <li><span class="lab-fecha">Jan – Feb 2026</span><span class="lab-texto" data-i18n-html="lab-hakuna"><strong>Webs para comunidades</strong> · Hakuna (grupos por ciudad) y Rezar en gerundio</span><a class="lab-link" href="https://github.com/Fedes10/HakunaGroupsLinks" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></li>
+          <li><span class="lab-fecha">2025</span><span class="lab-texto" data-i18n-html="lab-albero"><strong>Turnos Caseta El Albero</strong> · los turnos de una caseta de la Feria de Córdoba</span><a class="lab-link" href="https://github.com/Fedes10/Turnos-Caseta-Albero" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></li>
+        </ul>
+          </div>
+        </details>
+
+      <!-- Galería de imágenes de proyectos -->
+      <details class="plegable plegable-galeria" data-uso="galeria-proyectos">
+          <summary><i class="fas fa-images" aria-hidden="true"></i> <span data-i18n="gallery-projects">Galería de proyectos</span></summary>
+          <div class="plegable-dentro">
+
+        <div class="img-slideshow">
+          <div class="imgss-track" id="trackProjects">
+            <img src="Proyectos/el-regreso.webp" alt="El Regreso" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/faiten.webp" alt="Faiten" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/genesis.webp" alt="Génesis" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/coro-esperanza.webp" alt="Coro Joven Esperanza" data-i18n-attr="alt:p-coro-titulo" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/sevilla-2027.webp" alt="Encuentro Mundial Sevilla 2027" data-i18n-attr="alt:p-sevilla-titulo" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/app-guadalupe-2026.webp" alt="App de Guadalupe" data-i18n-attr="alt:p-guadalupe-titulo" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/logo-f10.webp" alt="F10" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/server1.jpg" alt="Servidor" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/metasploit.png" alt="Metasploit" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/metasploit2.png" alt="Metasploit 2" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/pfsense.webp" alt="pfSense" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/cisco.png" alt="Cisco" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/WebCleverFactu.webp" alt="CleverFactu" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/pantallamonitor2.jpeg" alt="Pantalla monitor 2" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/pantallamonitor1.jpeg" alt="Pantalla monitor 1" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/saborescordobeses.webp" alt="Sabores Cordobeses" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/LogoSaboresCordobeses.png" alt="Logo de Sabores Cordobeses" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/saborescordobeses1.png" alt="Sabores Cordobeses 1" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/arduino.webp" alt="Arduino" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/web1.png" alt="Web 1" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/web2.png" alt="Web 2" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/web3.png" alt="Web 3" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/web4.png" alt="Web 4" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/web6.webp" alt="Web 6" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/web7.png" alt="Web 7" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/gnuhealth.png" alt="GNU Health" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/dj1.jpg" alt="DJ 1" class="imgss-slide" loading="lazy">
+            <img src="Proyectos/dj2.jpg" alt="DJ 2" class="imgss-slide" loading="lazy">
+          </div>
+          <button type="button" class="imgss-btn imgss-prev" data-i18n-attr="aria-label:galeria-anterior" aria-label="Imagen anterior"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+          <button type="button" class="imgss-btn imgss-next" data-i18n-attr="aria-label:galeria-siguiente" aria-label="Imagen siguiente"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+          <div class="imgss-dots" id="dotsProjects"></div>
+        </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+
+    <!-- servicios -->
+    <section class="section" id="servicios">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label" data-i18n="s04-label">Servicios</span>
+        <h2 class="section-title" data-i18n="s04-title">Lo que puedo hacer por ti</h2>
+        <p class="section-intro" data-i18n="serv-intro">Desarrollo de aplicaciones multiplataforma, páginas web y servidores para negocios, asociaciones y particulares, en Córdoba y en remoto. Presupuesto cerrado y por escrito, sin sorpresas.</p>
+      </div>
+
+      <div class="serv-grid">
+        <article class="serv-card reveal-up">
+          <div class="serv-icono"><i class="fas fa-mobile-screen-button" aria-hidden="true"></i></div>
+          <h3 data-i18n="serv1-t">Apps multiplataforma</h3>
+          <p data-i18n="serv1-d">Una app para tu negocio, asociación o evento, en Android, en la web y en Windows con el mismo código (Flutter). También se instala en iPhone como app web, y lleva un panel para que publiques tú.</p>
+          <p class="serv-precio" data-i18n-html="serv1-precio">De 0 € a unos 1.200 €, según el caso</p>
+        </article>
+        <article class="serv-card reveal-up delay-1">
+          <div class="serv-icono"><i class="fas fa-globe" aria-hidden="true"></i></div>
+          <h3 data-i18n="serv2-t">Webs profesionales</h3>
+          <p data-i18n="serv2-d">Webs rápidas, adaptadas al móvil, en uno o varios idiomas y preparadas para Google. Desde una página de presentación hasta un WordPress completo que gestionas tú.</p>
+          <p class="serv-precio" data-i18n-html="serv2-precio">De 0 € a unos 200 € por una web sencilla de hasta 5 páginas</p>
+        </article>
+        <article class="serv-card reveal-up delay-2">
+          <div class="serv-icono"><i class="fas fa-server" aria-hidden="true"></i></div>
+          <h3 data-i18n="serv3-t">Servidores y alojamiento</h3>
+          <p data-i18n="serv3-d">Tu propio servidor (VPS) con Docker y Cloudflare, sin puertos abiertos, con copias de seguridad cifradas y con tu dominio y tu correo bien configurados.</p>
+          <p class="serv-precio" data-i18n-html="serv3-precio">De 0 € a unos 50 € por montarlo y protegerlo. El alquiler del servidor va aparte, desde unos 9 € al mes.</p>
+        </article>
+        <article class="serv-card reveal-up">
+          <div class="serv-icono"><i class="fas fa-right-left" aria-hidden="true"></i></div>
+          <h3 data-i18n="serv4-t">Migraciones</h3>
+          <p data-i18n="serv4-d">Paso tu web o tu blog (WordPress, Blogger…) a un alojamiento propio sin perder entradas, fotos ni posicionamiento.</p>
+          <p class="serv-precio" data-i18n-html="serv4-precio">De 0 € a unos 100 €, según el caso</p>
+        </article>
+        <article class="serv-card reveal-up delay-1">
+          <div class="serv-icono"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
+          <h3 data-i18n="serv5-t">Seguridad y mantenimiento</h3>
+          <p data-i18n="serv5-d">Reviso y protejo lo que ya tienes con actualizaciones, cabeceras de seguridad, copias que de verdad se pueden restaurar y avisos si algo se cae.</p>
+          <p class="serv-precio" data-i18n-html="serv5-precio">De 0 € a unos 20 €, según el caso</p>
+        </article>
+        <article class="serv-card reveal-up delay-2">
+          <div class="serv-icono"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i></div>
+          <h3 data-i18n="serv6-t">Soporte técnico</h3>
+          <p data-i18n="serv6-d">Ordenadores, redes e incidencias, en persona en Córdoba o en remoto. Instalación, reparación, puesta a punto y asesoramiento.</p>
+          <p class="serv-precio" data-i18n-html="serv6-precio">De 0 € a unos 20 €, según el caso</p>
+        </article>
+      </div>
+      <p class="serv-nota reveal-up" data-i18n="serv-nota">Son precios aproximados: cada caso es distinto, y unos salen por menos y otros por más. Cada proyecto lleva su presupuesto cerrado y por escrito, con lo que incluye y los plazos, y sin compromiso.</p>
+
+    </div>
+  </section>
+
+
+    <!-- por-que -->
+    <section class="section metodo" id="por-que">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label" data-i18n="met-label">Por qué conmigo</span>
+        <h2 class="section-title" data-i18n="met-title">Lo que no se ve también cuenta</h2>
+        <p class="section-intro" data-i18n="met-intro">Hoy cualquiera vende una app hecha con IA en pocos días. Por fuera puede quedar bien, pero lo que decide si funciona dentro de un año está detrás.</p>
+      </div>
+
+      <div class="comparativa">
+        <div class="comp-col comp-otros reveal-left">
+          <h3><i class="fas fa-bolt" aria-hidden="true"></i><span data-i18n="comp-otros-t">Hecha deprisa con IA</span></h3>
+          <ul>
+            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o1">Buena apariencia, pero código sin revisar ni probar</span></li>
+            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o2">Contraseñas y claves dentro del código</span></li>
+            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o3">Acceso al servidor con contraseña y puertos expuestos a internet</span></li>
+            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o4">Servicios sin aislar y con permisos de administrador</span></li>
+            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o5">Sin copias de seguridad, o sin comprobar que se pueden restaurar</span></li>
+            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o6">Cambios directos en producción, sin forma de volver atrás</span></li>
+            <li><i class="fas fa-xmark" aria-hidden="true"></i><span data-i18n="comp-o7">Sin documentación de cómo está montada</span></li>
+          </ul>
+        </div>
+        <div class="comp-col comp-yo reveal-right">
+          <h3><i class="fas fa-shield-halved" aria-hidden="true"></i><span data-i18n="comp-yo-t">Hecha conmigo</span></h3>
+          <ul>
+            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n="comp-y1">Diseño y código revisados por mí, con pruebas automáticas</span></li>
+            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n="comp-y2">Secretos fuera del código, en ficheros que nunca suben a GitHub</span></li>
+            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n="comp-y3">Acceso solo con llave SSH, cortafuegos y bloqueo de ataques con fail2ban</span></li>
+            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n="comp-y4">Cada servicio en su contenedor Docker, sin permisos de administrador</span></li>
+            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n="comp-y5">Copias cifradas y un vigilante que avisa al momento si algo se cae</span></li>
+            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n="comp-y6">Cada cambio en su rama, revisado y con su número de versión para poder volver atrás</span></li>
+            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n="comp-y7">Todo documentado, con cada decisión y cada fallo apuntados</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <figure class="metodo-cita reveal-up">
+        <img src="Imagenes/FotoFedeCV.webp" alt="" class="cita-foto" width="832" height="1264" loading="lazy" />
+        <div>
+          <blockquote data-i18n-html="met-historia">Empecé programando a mano. Hoy la IA es una herramienta más, y muy buena, pero <strong>no sustituye saber qué hay detrás</strong>.</blockquote>
+          <figcaption>Fedes10</figcaption>
+        </div>
+      </figure>
+
+      <details class="plegable plegable-normas metodo-normas" data-uso="normas">
+          <summary><i class="fas fa-list-check" aria-hidden="true"></i> <span data-i18n="normas-titulo">Las normas que aplico en cada proyecto</span></summary>
+          <div class="plegable-dentro">
+          <ul>
+          <li><i class="fas fa-shield-halved" aria-hidden="true"></i><span data-i18n-html="norma1"><strong>Servidor blindado</strong>Lo protejo paso a paso, desde quién puede entrar hasta las copias de seguridad</span></li>
+          <li><i class="fas fa-cubes" aria-hidden="true"></i><span data-i18n-html="norma2"><strong>Cada parte, aislada</strong>Cada pieza funciona por separado y solo con los permisos que necesita</span></li>
+          <li><i class="fas fa-code-branch" aria-hidden="true"></i><span data-i18n-html="norma3"><strong>Control de versiones</strong>Cada cambio queda registrado, revisado y con su número de versión</span></li>
+          <li><i class="fas fa-cloud" aria-hidden="true"></i><span data-i18n-html="norma4"><strong>Publicación segura</strong>Tu web sale a internet siempre con HTTPS y sin abrir puertas en el servidor</span></li>
+          <li><i class="fas fa-tower-observation" aria-hidden="true"></i><span data-i18n-html="norma5"><strong>Vigilancia continua</strong>Me avisa al momento si algo se cae, se llena o alguien intenta entrar</span></li>
+          <li><i class="fas fa-book" aria-hidden="true"></i><span data-i18n-html="norma6"><strong>Documentación</strong>Una guía de cada proyecto que explica cómo está montado y por qué</span></li>
+        </ul>
+          </div>
+        </details>
+    </div>
+  </section>
+
+
+    <!-- como-trabajo -->
+    <section class="section" id="como-trabajo">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label" data-i18n="s-como-label">Cómo trabajo</span>
+        <h2 class="section-title" data-i18n="s-como-title">Sin sorpresas, de principio a fin</h2>
+      </div>
+      <!-- Preguntas frecuentes: las mismas van como FAQPage en los datos estructurados -->
+      <div class="faq reveal-up">
+        <h3 class="faq-titulo" data-i18n="faq-titulo">Preguntas frecuentes</h3>
+        <details class="faq-item">
+          <summary data-i18n="faq1-p">¿Qué es una app multiplataforma?</summary>
+          <p data-i18n="faq1-r">Es una app que se programa una sola vez y funciona en Android, en la web y en Windows. La hago con Flutter, de Google. Así cuesta menos y tiene lo mismo en todos los dispositivos.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq2-p">¿Puedes hacer una app que funcione en iPhone?</summary>
+          <p data-i18n="faq2-r">Sí. Se instala desde Safari como una app web y queda en la pantalla de inicio como cualquier otra. Si además tiene que estar en la App Store, lo vemos en el presupuesto.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq3-p">¿Cuánto cuesta y cuánto tarda?</summary>
+          <p data-i18n="faq3-r">Depende de cada caso. Para que te hagas una idea, una web sencilla va de 0 € a unos 200 €, montar tu servidor de 0 € a unos 50 € y una app de 0 € a unos 1.200 €; unos proyectos salen por menos y otros por más. Te hago un presupuesto cerrado y por escrito, con los plazos. La primera conversación es gratis.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq4-p">¿Trabajas solo en Córdoba?</summary>
+          <p data-i18n="faq4-r">No. En Córdoba puedo ir en persona, y en remoto trabajo para cualquier sitio de España o de fuera, en español o en inglés.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq5-p">¿Te encargas también del servidor, el dominio y el mantenimiento?</summary>
+          <p data-i18n="faq5-r">Sí. Monto el servidor, configuro tu dominio y tu correo y dejo copias de seguridad. Si quieres, también me encargo del mantenimiento.</p>
+        </details>
+      </div>
+
+      <div class="serv-cta reveal-up">
+        <div class="serv-cta-texto">
+          <h3 data-i18n="serv-cta-titulo">¿Tienes un proyecto en mente?</h3>
+          <p data-i18n="serv-cta-texto">Cuéntamelo y te preparo un presupuesto sin compromiso.</p>
+        </div>
+        <div class="serv-cta-acciones">
+          <a class="btn-primary" href="mailto:fedestalgat@gmail.com?subject=Presupuesto%20desde%20fedes10.com" data-i18n-attr="href:serv-cta-mailto"><i class="fas fa-paper-plane" aria-hidden="true"></i> <span data-i18n="serv-cta-btn">Pedir presupuesto</span></a>
+          <a class="serv-cta-link" href="https://linkedin.com/in/fedes10/" target="_blank" rel="noopener"><i class="fab fa-linkedin" aria-hidden="true"></i> <span data-i18n="serv-cta-link">o escríbeme por LinkedIn</span></a>
+        </div>
       </div>
     </div>
   </section>
 
 
-  <!-- ========== 09 · CONTACTO ========== -->
-  <section class="section section-contact" id="contacto">
+    <!-- emprender -->
+    <section class="section emprender" id="emprender">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label" data-i18n="s10-label">Emprender</span>
+        <h2 class="section-title" data-i18n="s10-title">¿Construimos algo juntos?</h2>
+        <p class="section-intro" data-i18n-html="emp-intro">Además de los proyectos para clientes, quiero emprender: llevar <strong>Faiten</strong> mucho más lejos o sumarme a otro proyecto con futuro.</p>
+      </div>
+
+      <div class="emprender-rejilla reveal-up">
+        <div class="emprender-caja">
+          <h3 class="emprender-titulo"><i class="fas fa-magnifying-glass" aria-hidden="true"></i> <span data-i18n="emp-busco">Qué busco</span></h3>
+          <ul>
+            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n-html="emp-busco1"><strong>Ventas y crecimiento</strong>, para que el producto llegue a la gente</span></li>
+            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n-html="emp-busco2"><strong>IA de verdad</strong>: modelos, datos o visión por computador</span></li>
+            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n-html="emp-busco3"><strong>Proyectos con ambición</strong> en los que sumar desde el principio</span></li>
+            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n-html="emp-busco4"><strong>Gente competente y con ganas</strong>, que vaya en serio y sepa usar la IA</span></li>
+          </ul>
+        </div>
+        <div class="emprender-caja">
+          <h3 class="emprender-titulo"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i> <span data-i18n="emp-aporto">Qué aporto</span></h3>
+          <ul>
+            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n-html="emp-aporto1"><strong>Apps y webs</strong> para Android, iPhone y web, de la idea al servidor</span></li>
+            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n-html="emp-aporto2"><strong>Servidores, despliegue y ciberseguridad</strong>, en mi propia infraestructura</span></li>
+            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n-html="emp-aporto3"><strong>IA usada con criterio</strong>: código ordenado, documentado y seguro</span></li>
+            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n-html="emp-aporto4"><strong>Productos reales</strong> que la gente ya usa</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="emprender-cta reveal-up">
+        <a class="btn-primary" href="mailto:fedestalgat@gmail.com?subject=Emprender%20juntos" data-i18n-attr="href:emp-mailto"><i class="fas fa-paper-plane" aria-hidden="true"></i> <span data-i18n="emp-btn-escribe">Hablemos</span></a>
+        <a class="btn-outline" href="https://faiten.fedes10.com" target="_blank" rel="noopener"><span data-i18n="emp-btn-faiten">Conoce Faiten</span> <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </section>
+  </div>
+
+
+  <!-- ========== CONTACTO (para las dos partes) ========== -->
+  <div data-parte="contacto">
+    <section class="section section-contact" id="contacto">
     <div class="contact-bg-pattern" aria-hidden="true"></div>
     <div class="contact-bg-glow" aria-hidden="true"></div>
     <div class="container">
       <div class="section-header reveal-up">
-        <div class="section-num" aria-hidden="true">09</div>
         <span class="section-label" data-i18n="s08-label">Contacto</span>
-        <h2 class="section-title" data-i18n="s08-title">Cuéntame tu proyecto</h2>
+        <h2 class="section-title" data-i18n="s08-title">¿Hablamos?</h2>
       </div>
 
       <div class="contact-wrapper reveal-up">
@@ -1521,44 +1658,7 @@ SEGURIDAD:
       </div>
     </div>
   </section>
-
-  <!-- ========== EMPRENDER (la última, pequeña: lo que busca y lo que aporta para emprender) ========== -->
-  <section class="section section-alt emprender" id="emprender">
-    <div class="container">
-      <div class="section-header reveal-up">
-        <div class="section-num" aria-hidden="true">10</div>
-        <span class="section-label" data-i18n="s10-label">Emprender</span>
-        <h2 class="section-title" data-i18n="s10-title">¿Construimos algo juntos?</h2>
-        <p class="section-intro" data-i18n-html="emp-intro">Además de los proyectos para clientes, quiero emprender: llevar <strong>Faiten</strong> mucho más lejos o sumarme a otro proyecto con futuro.</p>
-      </div>
-
-      <div class="emprender-rejilla reveal-up">
-        <div class="emprender-caja">
-          <h3 class="emprender-titulo"><i class="fas fa-magnifying-glass" aria-hidden="true"></i> <span data-i18n="emp-busco">Qué busco</span></h3>
-          <ul>
-            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n-html="emp-busco1"><strong>Ventas y crecimiento</strong>, para que el producto llegue a la gente</span></li>
-            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n-html="emp-busco2"><strong>IA de verdad</strong>: modelos, datos o visión por computador</span></li>
-            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n-html="emp-busco3"><strong>Proyectos con ambición</strong> en los que sumar desde el principio</span></li>
-            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n-html="emp-busco4"><strong>Gente competente y con ganas</strong>, que vaya en serio y sepa usar la IA</span></li>
-          </ul>
-        </div>
-        <div class="emprender-caja">
-          <h3 class="emprender-titulo"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i> <span data-i18n="emp-aporto">Qué aporto</span></h3>
-          <ul>
-            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n-html="emp-aporto1"><strong>Apps y webs</strong> para Android, iPhone y web, de la idea al servidor</span></li>
-            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n-html="emp-aporto2"><strong>Servidores, despliegue y ciberseguridad</strong>, en mi propia infraestructura</span></li>
-            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n-html="emp-aporto3"><strong>IA usada con criterio</strong>: código ordenado, documentado y seguro</span></li>
-            <li><i class="fas fa-check" aria-hidden="true"></i><span data-i18n-html="emp-aporto4"><strong>Productos reales</strong> que la gente ya usa</span></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="emprender-cta reveal-up">
-        <a class="btn-primary" href="mailto:fedestalgat@gmail.com?subject=Emprender%20juntos" data-i18n-attr="href:emp-mailto"><i class="fas fa-paper-plane" aria-hidden="true"></i> <span data-i18n="emp-btn-escribe">Hablemos</span></a>
-        <a class="btn-outline" href="https://faiten.fedes10.com" target="_blank" rel="noopener"><span data-i18n="emp-btn-faiten">Conoce Faiten</span> <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-      </div>
-    </div>
-  </section>
+  </div>
 
   </main>
 
@@ -1567,7 +1667,7 @@ SEGURIDAD:
   <footer class="footer">
     <div class="footer-inner">
       <span class="footer-brand">Fedes10</span>
-      <span class="footer-copy" data-i18n="footer-copy">© 2024–2026 Fedes10 · Todos los derechos reservados</span>
+      <span class="footer-copy" data-i18n="footer-copy">© 2024–2027 Fedes10 · Todos los derechos reservados</span>
       <div class="footer-links">
         <a href="mailto:fedestalgat@gmail.com" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
         <a href="https://linkedin.com/in/fedes10/" target="_blank" rel="me noopener" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
@@ -1587,7 +1687,7 @@ SEGURIDAD:
     <i class="fas fa-chevron-up" aria-hidden="true"></i>
   </button>
 
-  <script src="script.js?v=2ea1f416e6"></script>
+  <script src="script.js?v=5ad282eedb"></script>
 
 </body>
 
