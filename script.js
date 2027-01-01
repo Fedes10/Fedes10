@@ -5,7 +5,7 @@
 ┃╭━━┫┃━┫╭╮┃┃━┫━━┫┃┃┃┃┃┃┃
 ┃┃╱╱┃┃━┫╰╯┃┃━╋━━┣╯╰┫╰━╯┃
 ╰╯╱╱╰━━┻━━┻━━┻━━┻━━┻━━━╯
-fedes10.com — script.js · © 2024-2026 Federico Lora · Todos los derechos reservados
+fedes10.com — script.js · © 2024-2027 Federico Lora · Todos los derechos reservados
 */
 
 // ============================================================
@@ -107,13 +107,26 @@ document.addEventListener('DOMContentLoaded', () => {
   navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', cerrarMenu));
   document.addEventListener('keydown', e => { if (e.key === 'Escape') cerrarMenu(); });
 
-  // Sección activa en la barra
+  // Dónde está el visitante: la parte (Currículum, F10…) en el menú, y el apartado en la barra de esa parte
   const secciones = document.querySelectorAll('section[id], header[id]');
-  const enlaces = document.querySelectorAll('.nav-links a[data-section]');
+  const enlaces = document.querySelectorAll('a[data-section]');
+  const enlacesParte = document.querySelectorAll('a[data-parte]');
+  let seccionAnterior = '';
   function seccionActiva() {
-    let actual = 'hero';
-    secciones.forEach(s => { if (window.scrollY >= s.offsetTop - 160) actual = s.id; });
-    enlaces.forEach(a => a.classList.toggle('active', a.dataset.section === actual));
+    let actual = secciones[0];
+    secciones.forEach(s => { if (window.scrollY >= s.offsetTop - 160) actual = s; });
+    if (actual.id === seccionAnterior) return;
+    seccionAnterior = actual.id;
+    const caja = actual.closest('div[data-parte]');
+    const parte = caja ? caja.dataset.parte : 'hero';
+    enlacesParte.forEach(a => a.classList.toggle('active', a.dataset.parte === parte));
+    enlaces.forEach(a => {
+      const activo = a.dataset.section === actual.id;
+      a.classList.toggle('active', activo);
+      // En el móvil la barra de apartados no cabe entera: se corre sola para que se vea el de ahora
+      const barra = activo && a.closest('.parte-indice-dentro');
+      if (barra) barra.scrollTo({ left: a.offsetLeft - (barra.clientWidth - a.offsetWidth) / 2, behavior: 'smooth' });
+    });
   }
 
   const orbes = document.querySelectorAll('.orb');
@@ -140,20 +153,51 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
   // ===== Filtros de proyectos =====
+  // De entrada se ven seis; los de data-mas salen con «Ver los once proyectos» o al filtrar
   const filtros = document.querySelectorAll('.proj-filtro');
   const tarjetas = document.querySelectorAll('.proj-card');
+  const botonMas = document.getElementById('projMas');
+  let grupo = 'todos', verTodos = false;
+  function pintarProyectos() {
+    tarjetas.forEach(t => {
+      const entra = grupo === 'todos'
+        ? verTodos || !('mas' in t.dataset)
+        : t.dataset.cat.split(' ').includes(grupo);
+      if (entra && t.hidden) t.classList.add('visible');   // que no se quede invisible esperando al observador
+      t.hidden = !entra;
+    });
+    botonMas.hidden = grupo !== 'todos';
+    botonMas.setAttribute('aria-expanded', String(verTodos));
+    botonMas.children[0].hidden = verTodos;
+    botonMas.children[1].hidden = !verTodos;
+  }
+  botonMas.addEventListener('click', () => {
+    verTodos = !verTodos;
+    pintarProyectos();
+    if (!verTodos) botonMas.scrollIntoView({ block: 'center' });   // al plegar, no dejar al visitante más abajo
+  });
+  pintarProyectos();
+
+  // Un enlace a un proyecto de los que no se ven de entrada lo enseña antes de ir
+  const irAlDestino = () => {
+    const destino = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (!destino || !destino.hidden || !destino.matches('.proj-card')) return;
+    grupo = 'todos';
+    verTodos = true;
+    pintarProyectos();
+    destino.scrollIntoView();
+  };
+  irAlDestino();
+  window.addEventListener('hashchange', irAlDestino);
+
   filtros.forEach(boton => boton.addEventListener('click', () => {
-    const grupo = boton.dataset.filtro;
+    grupo = boton.dataset.filtro;
     filtros.forEach(b => {
       const activo = b === boton;
       b.classList.toggle('activo', activo);
       b.setAttribute('aria-pressed', String(activo));
     });
-    tarjetas.forEach(t => {
-      const entra = grupo === 'todos' || t.dataset.cat.split(' ').includes(grupo);
-      t.hidden = !entra;
-      if (entra) t.classList.add('visible');   // que no se quede invisible esperando al observador
-    });
+    pintarProyectos();
   }));
 
 
@@ -172,6 +216,7 @@ document.addEventListener('DOMContentLoaded', () => {
     copia.alt = '';
     copia.setAttribute('aria-hidden', 'true');
     track.appendChild(copia);
+    const plegada = track.closest('details');
     let actual = 0, pos = 0, temporizador;
 
     fotos.forEach((_, i) => {
@@ -216,7 +261,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function arrancar() {
       clearInterval(temporizador);
-      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) temporizador = setInterval(() => ir(actual + 1), 4500);
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) temporizador = setInterval(() => { if (!plegada || plegada.open) ir(actual + 1); }, 4500);
     }
     function reiniciar() { arrancar(); }
     mover(0, false);
@@ -278,7 +323,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
   // ===== Firma en la consola =====
-  console.log('%c Fedes10 · fedes10.com · © 2024-2026 ', 'background:#1447a0;color:#fff;padding:6px 18px;border-radius:4px;font-family:monospace;');
+  console.log('%c Fedes10 · fedes10.com · © 2024-2027 ', 'background:#1447a0;color:#fff;padding:6px 18px;border-radius:4px;font-family:monospace;');
 
 });
 
@@ -321,9 +366,13 @@ document.addEventListener('DOMContentLoaded', () => {
     if (id === 'themeToggle') return 'tema';
     if (id === 'langToggle') return 'idioma';
     if (id === 'navToggle') return 'menu-movil';
+    if (id === 'projMas') return 'proyectos-ver-todos';
+    if (el.classList.contains('puerta')) return `puerta-${el.getAttribute('href').slice(1)}`;
     if (el.tagName === 'SUMMARY') {
-      const todas = [...document.querySelectorAll('details')];
-      return `faq-${todas.indexOf(el.closest('details')) + 1}`;
+      const caja = el.closest('details');
+      if (caja.dataset.uso) return `abrir-${caja.dataset.uso}`;
+      const todas = [...document.querySelectorAll('.faq-item')];
+      return `faq-${todas.indexOf(caja) + 1}`;
     }
     const href = el.getAttribute('href') || '';
     if (/\.pdf(\?|$)/i.test(href)) return `cv-${zona(el)}`;
