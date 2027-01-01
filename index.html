@@ -363,7 +363,7 @@ SEGURIDAD:
   <!-- Letras propias (sin pedir nada a Google): Manrope para todo y JetBrains Mono para los detalles -->
   <link rel="preload" href="Fuentes/Manrope-Variable.woff" as="font" type="font/woff" crossorigin />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <link rel="stylesheet" href="estilos.css?v=e2fef52923" />
+  <link rel="stylesheet" href="estilos.css?v=7988e6ef18" />
 </head>
 
 <body>
@@ -401,9 +401,9 @@ SEGURIDAD:
           <li><a href="#servicios" data-section="servicios"><span data-i18n="nav-servicios">Servicios</span></a></li>
           <li><a href="#por-que" data-section="por-que"><span data-i18n="met-label">Por qué conmigo</span></a></li>
           <li><a href="#como-trabajo" data-section="como-trabajo"><span data-i18n="nav-como-trabajo">Cómo trabajo</span></a></li>
-          <li><a href="#emprender" data-section="emprender"><span data-i18n="s10-label">Emprender</span></a></li>
         </ul>
       </li>
+      <li><a href="#emprender" data-parte="emprender"><span data-i18n="s10-label">Emprender</span></a></li>
       <li><a href="#contacto" data-parte="contacto"><span data-i18n="nav-contacto">Contacto</span></a></li>
     </ul>
 
@@ -447,17 +447,17 @@ SEGURIDAD:
           <span class="hero-nombre">Fedes10</span>
           <span class="hero-promesa" data-i18n-html="portada-promesa">Desarrollador full stack <em>y de apps multiplataforma</em></span>
         </h1>
-        <p class="hero-lead" data-i18n-html="portada-lead">Por las mañanas desarrollo y dirijo proyectos en CleverByte. Por las tardes hago apps, webs y servidores a medida como <strong>F10</strong>.</p>
+        <p class="hero-lead" data-i18n-html="portada-lead"><span>Por la mañana, desarrollo y dirección de proyectos en CleverByte.</span><span>Por la tarde, apps, webs y servidores a medida con <strong>F10</strong>.</span></p>
       </div>
 
-      <!-- Las dos puertas: cada una lleva a su parte de la página -->
+      <!-- Las tres puertas: cada una lleva a su parte de la página -->
       <div class="puertas">
         <a href="#curriculum" class="puerta puerta-cv reveal-up delay-1">
           <span class="puerta-etiqueta"><i class="fas fa-user" aria-hidden="true"></i> <span data-i18n="nav-curriculum">Currículum</span></span>
           <span class="puerta-titulo" data-i18n="puerta-cv-titulo">Quién soy y qué sé hacer</span>
           <span class="puerta-datos">
             <span class="puerta-dato"><i class="fas fa-briefcase" aria-hidden="true"></i><span data-i18n-html="puerta-cv1"><strong>CleverByte</strong>Desarrollador full stack y director de proyectos</span></span>
-            <span class="puerta-dato"><i class="fas fa-graduation-cap" aria-hidden="true"></i><span data-i18n-html="puerta-cv2"><strong>DAM, 2.º curso</strong>Con ASIR y SMR terminados</span></span>
+            <span class="puerta-dato"><i class="fas fa-graduation-cap" aria-hidden="true"></i><span data-i18n-html="puerta-cv2"><strong>Cursando 2<sup class="ordinal">º</sup> de DAM</strong>Con ASIR y SMR terminados</span></span>
             <span class="puerta-dato"><i class="fas fa-award" aria-hidden="true"></i><span data-i18n-html="puerta-cv3"><strong>Andalucía Skills 2025</strong>Finalista en Administración de Sistemas en Red</span></span>
           </span>
           <span class="puerta-ir"><span data-i18n="puerta-cv-ir">Ver mi currículum</span> <i class="fas fa-arrow-down" aria-hidden="true"></i></span>
@@ -472,6 +472,16 @@ SEGURIDAD:
           </span>
           <span class="puerta-ir"><span data-i18n="puerta-f10-ir">Ver proyectos y servicios</span> <i class="fas fa-arrow-down" aria-hidden="true"></i></span>
         </a>
+        <a href="#emprender" class="puerta puerta-emprender reveal-up delay-3">
+          <span class="puerta-etiqueta"><i class="fas fa-handshake" aria-hidden="true"></i> <span data-i18n="s10-label">Emprender</span></span>
+          <span class="puerta-titulo" data-i18n="puerta-emp-titulo">¿Construimos algo juntos?</span>
+          <span class="puerta-datos">
+            <span class="puerta-dato"><i class="fas fa-magnifying-glass" aria-hidden="true"></i><span data-i18n-html="puerta-emp1"><strong>Qué busco</strong>Ventas, IA y gente con ganas</span></span>
+            <span class="puerta-dato"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i><span data-i18n-html="puerta-emp2"><strong>Qué aporto</strong>Apps, webs y servidores, de la idea a producción</span></span>
+            <span class="puerta-dato"><i class="fas fa-rocket" aria-hidden="true"></i><span data-i18n-html="puerta-emp3"><strong>Faiten</strong>Mi proyecto personal más grande</span></span>
+          </span>
+          <span class="puerta-ir"><span data-i18n="puerta-emp-ir">Ver cómo emprender juntos</span> <i class="fas fa-arrow-down" aria-hidden="true"></i></span>
+        </a>
       </div>
     </div>
   </header>
@@ -480,17 +490,7 @@ SEGURIDAD:
   <main>
 
   <!-- ========== PARTE 1 · CURRÍCULUM ========== -->
-  <div class="parte parte-cv" data-parte="curriculum">
-    <header class="parte-cabeza parte-cabeza-cv" id="curriculum">
-      <div class="container parte-cabeza-dentro">
-        <div>
-          <h2 class="parte-titulo" data-i18n="nav-curriculum">Currículum</h2>
-          <p class="parte-lead" data-i18n="parte-cv-lead">Mi experiencia, lo que sé hacer y lo que he estudiado.</p>
-        </div>
-        <a href="CV-Federico-Lora.pdf?v=20261129" class="btn-primary" download data-i18n-attr="href:cv-pdf"><i class="fa-regular fa-file" aria-hidden="true"></i> <span data-i18n="nav-btn-cv">Descargar CV</span></a>
-      </div>
-    </header>
-
+  <div class="parte parte-cv" data-parte="curriculum" id="curriculum">
     <nav class="parte-indice" data-i18n-attr="aria-label:indice-cv" aria-label="Apartados del currículum">
       <div class="parte-indice-dentro">
         <a href="#sobre-mi" data-section="sobre-mi"><span data-i18n="nav-sobre-mi">Sobre mí</span></a>
@@ -522,17 +522,17 @@ SEGURIDAD:
             <div class="info-card"><i class="fas fa-map-marker-alt" aria-hidden="true"></i><span data-i18n="about-location">Córdoba, España</span></div>
             <div class="info-card"><i class="fas fa-car" aria-hidden="true"></i><span data-i18n="about-carnet">Carnet B y vehículo propio</span></div>
             <div class="info-card"><i class="fas fa-language" aria-hidden="true"></i><span data-i18n="about-idioma">Inglés B1 certificado</span></div>
-            <div class="info-card"><i class="fas fa-graduation-cap" aria-hidden="true"></i><span data-i18n="about-estudios">DAM · 2.º curso</span></div>
+            <div class="info-card"><i class="fas fa-graduation-cap" aria-hidden="true"></i><span data-i18n-html="about-estudios">Cursando 2<sup class="ordinal">º</sup> de DAM</span></div>
           </div>
         </div>
         <div class="about-text reveal-right">
-          <p class="about-lead" data-i18n-html="about-lead">Soy <strong>Federico Lora</strong> (Fedes10), Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR), y trabajo como <strong>desarrollador full stack y director de proyectos en CleverByte Consulting</strong>, en Córdoba, donde llevo varios proyectos a la vez, como <strong>Cleo AI</strong>, que desarrollé entero, y <strong>Turyos</strong>, que ahora dirijo. Por las tardes termino el <strong>Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)</strong>.</p>
+          <p class="about-lead" data-i18n-html="about-lead">Soy <strong>Federico Lora</strong> (Fedes10), Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR), y trabajo como <strong>desarrollador full stack y director de proyectos en <a class="enlace-nombre" href="https://www.cleverbyte.es/" target="_blank" rel="noopener">CleverByte Consulting</a></strong>, en Córdoba, donde llevo varios proyectos a la vez, como <strong><a class="enlace-nombre" href="https://cleverxia.com/" target="_blank" rel="noopener">Cleo AI</a></strong>, que desarrollé entero, y <strong><a class="enlace-nombre" href="https://turyos.com/" target="_blank" rel="noopener">Turyos</a></strong>, que ahora dirijo. Por las tardes termino el <strong>Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)</strong>.</p>
             <details class="plegable plegable-texto" data-uso="sobre-mi">
           <summary><span data-i18n="leer-mas">Leer más sobre mí</span></summary>
           <div class="plegable-dentro">
           <p data-i18n-html="about-p2">Me muevo entre dos mundos que se complementan. Por un lado, los <strong>sistemas</strong>, con la administración de servidores Linux y Windows, redes, hardware, ciberseguridad, bases de datos y soporte técnico. Por otro, el <strong>desarrollo</strong>, con aplicaciones multiplataforma en <strong>Flutter</strong> para Android, web y Windows, webs, y los servidores donde viven, con Docker, PostgreSQL y Cloudflare. Mi punto fuerte es el <strong>frontend</strong>, aunque soy full stack y me encargo de todo.</p>
           <p data-i18n-html="about-p3">En departamentos IT como los del <strong>Hospital Cruz Roja</strong> y <strong>Magtel</strong> he administrado servidores, resuelto incidencias, reparado y mantenido equipos y desplegado servicios. También he implantado y gestionado plataformas como Dolibarr en Docker, Odoo, WordPress, Bizagi, GLPI, GNU Health y Tryton, Synology, Webmin e IIS en Windows Server.</p>
-          <p data-i18n-html="about-p4">Desde febrero de 2026 estoy llevando a producción proyectos propios y para clientes. Ya entregué la <strong>App de Guadalupe</strong> para la peregrinación de 2026 y la del <strong>Coro Joven Esperanza</strong>, y ahora mismo sigo con la web de la <strong>Asociación Socio-Cultural Génesis</strong>, la app y la web del Encuentro Mundial de Sevilla 2027 del <strong>Organismo Mundial de Cursillos de Cristiandad</strong> y <strong>Faiten</strong>, mi proyecto personal más grande. El Erasmus+ en Lituania me enseñó a trabajar en entornos internacionales, y me apasionan tanto los sistemas, las redes y el hardware como crear aplicaciones. Me implico en cada proyecto, aprendo rápido y doy siempre el máximo en cada tarea.<br><br>La frase que mejor me define es <em class="frase-verde">«La excelencia no es un acto, sino un hábito»</em>.</p>
+          <p data-i18n-html="about-p4">Desde febrero de 2026 estoy llevando a producción proyectos propios y para clientes. Ya entregué la <strong><a class="enlace-nombre" href="https://guadalupe2026.duckdns.org/" target="_blank" rel="noopener">App de Guadalupe</a></strong> para la peregrinación de 2026 y la del <strong><a class="enlace-nombre" href="https://coro.parroquiaesperanza.es/" target="_blank" rel="noopener">Coro Joven Esperanza</a></strong>, y ahora mismo sigo con la web de la <strong><a class="enlace-nombre" href="https://genesis.fedes10.com/" target="_blank" rel="noopener">Asociación Socio-Cultural Génesis</a></strong>, la app y la web del <strong><a class="enlace-nombre" href="https://sevilla2027.omcc-cursillos.org/" target="_blank" rel="noopener">Encuentro Mundial de Sevilla 2027</a></strong> del <strong>Organismo Mundial de Cursillos de Cristiandad</strong> y <strong><a class="enlace-nombre" href="https://faiten.fedes10.com/" target="_blank" rel="noopener">Faiten</a></strong>, mi proyecto personal más grande. El Erasmus+ en Lituania me enseñó a trabajar en entornos internacionales, y me apasionan tanto los sistemas, las redes y el hardware como crear aplicaciones. Me implico en cada proyecto, aprendo rápido y doy siempre el máximo en cada tarea.<span class="frase">La frase que mejor me define es <em class="frase-verde">«La excelencia no es un acto, sino un hábito»</em></span></p>
           </div>
         </details>
           <div class="about-stats">
@@ -1085,7 +1085,6 @@ SEGURIDAD:
         <a href="#servicios" data-section="servicios"><span data-i18n="nav-servicios">Servicios</span></a>
         <a href="#por-que" data-section="por-que"><span data-i18n="met-label">Por qué conmigo</span></a>
         <a href="#como-trabajo" data-section="como-trabajo"><span data-i18n="nav-como-trabajo">Cómo trabajo</span></a>
-        <a href="#emprender" data-section="emprender"><span data-i18n="s10-label">Emprender</span></a>
       </div>
     </nav>
 
@@ -1533,9 +1532,11 @@ SEGURIDAD:
       </div>
     </div>
   </section>
+  </div>
 
 
-    <!-- emprender -->
+  <!-- ========== EMPRENDER ========== -->
+  <div class="parte parte-emprender" data-parte="emprender">
     <section class="section emprender" id="emprender">
     <div class="container">
       <div class="section-header reveal-up">
@@ -1574,7 +1575,7 @@ SEGURIDAD:
   </div>
 
 
-  <!-- ========== CONTACTO (para las dos partes) ========== -->
+  <!-- ========== CONTACTO (para todo) ========== -->
   <div data-parte="contacto">
     <section class="section section-contact" id="contacto">
     <div class="contact-bg-pattern" aria-hidden="true"></div>
@@ -1600,11 +1601,9 @@ SEGURIDAD:
           </div>
           <div class="chat-card-body">
             <div class="chat-hilo">
-              <p class="chat-burbuja" data-i18n="contact-msg1">¿Tienes en mente una app, una web o un servidor?</p>
-              <p class="chat-burbuja" data-i18n="contact-msg2">Cuéntame qué necesitas y para cuándo, y te preparo un presupuesto cerrado y sin compromiso.</p>
-              <p class="chat-burbuja" data-i18n="contact-msg3">Y si buscas a alguien para tu equipo, también hablamos.</p>
+              <p class="chat-burbuja" data-i18n="contact-msg1">¿Tienes en mente una app, una web o tu propio servidor?</p>
+              <p class="chat-burbuja" data-i18n="contact-msg3">¿Buscas a alguien para tu equipo o quieres emprender?</p>
             </div>
-            <span class="message-time"><i class="fas fa-clock" aria-hidden="true"></i> <span data-i18n="contact-reply">Te respondo lo antes posible</span></span>
           </div>
           <div class="chat-card-contacts">
             <a href="mailto:fedestalgat@gmail.com" class="contact-item" title="Email">

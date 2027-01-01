@@ -4997,17 +4997,6 @@ body {
   border-bottom-left-radius: 18px
 }
 
-.chat-card-body .message-time {
-  margin-top: 0.75rem;
-  padding-left: 0.3rem;
-  font-style: normal
-}
-
-.chat-card-body .message-time i {
-  margin-right: 0.3rem;
-  color: var(--cyan-accent)
-}
-
 /* El escaparate de la cabecera en móviles y tabletas (22/10/2026): tenía una altura fija (250 / 360 px) y las tarjetas,
    que miden un % del ancho, crecían con la pantalla y se salían por abajo, con el pie «… ya funcionando» encima de la de
    Faiten (Fede, en su móvil). Ahora la caja guarda la proporción de las tarjetas (5:4), así que caben a cualquier ancho. */
@@ -5150,15 +5139,15 @@ body {
 }
 
 /* =====================================================================
-   DOS PARTES (01/01/2027): la portada con dos puertas, y debajo el
-   currículum y F10, cada uno con su cabecera y su barra de apartados.
+   DOS PARTES (01/01/2027): la portada con sus puertas, y debajo el
+   currículum y F10, cada uno con su barra de apartados, y emprender.
    ===================================================================== */
 :root {
   --alto-barra: 57px;
   --alto-indice: 48px
 }
 
-/* ── El menú: cuatro entradas; los apartados de cada parte solo salen en el menú del móvil ── */
+/* ── El menú: cinco entradas; los apartados de cada parte solo salen en el menú del móvil ── */
 .nav-sub {
   display: none
 }
@@ -5375,34 +5364,6 @@ body {
 /* ── La cabecera de cada parte ── */
 .parte-cabeza {
   scroll-margin-top: var(--alto-barra)
-}
-
-.parte-cabeza-cv {
-  padding: 3.6rem 0 2.2rem;
-  border-top: 1px solid var(--border);
-  background: var(--bg-surface1)
-}
-
-.parte-cabeza-dentro {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 1.5rem;
-  flex-wrap: wrap
-}
-
-.parte-titulo {
-  font-family: var(--font-display);
-  font-size: clamp(2.1rem, 4.4vw, 3.3rem);
-  font-weight: 800;
-  line-height: 1.05;
-  letter-spacing: -0.035em;
-  color: var(--text-primary)
-}
-
-.parte-lead {
-  margin-top: 0.6rem;
-  color: var(--text-secondary)
 }
 
 /* F10 es oscura siempre: dentro mandan los colores del tema oscuro */
@@ -5682,14 +5643,6 @@ body {
     left: 26%
   }
 
-  .parte-cabeza-cv {
-    padding: 2.4rem 0 1.5rem
-  }
-
-  .parte-cabeza-dentro {
-    gap: 1.1rem
-  }
-
   .parte-cabeza-f10 {
     padding: 3rem 1.1rem
   }
@@ -5874,4 +5827,124 @@ body {
   .btn-cv.btn-cv-secundario .btn-cv-text {
     display: inline !important
   }
+}
+
+/* ── Retoques de Fede (01/01/2027): tres puertas, «emprender» aparte y nombres que llevan a su web ── */
+#curriculum {
+  scroll-margin-top: calc(var(--alto-barra) - 1px)
+}
+
+/* Una línea para la mañana y otra para la tarde */
+.portada .hero-lead > span {
+  display: block
+}
+
+.portada .hero-lead > span + span {
+  margin-top: 0.35rem
+}
+
+/* El ordinal con su raya debajo: la letra de la web no la trae */
+sup.ordinal {
+  font-size: inherit;
+  line-height: inherit;
+  vertical-align: baseline;
+  text-decoration: underline;
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: -0.25em;
+  text-decoration-skip-ink: none
+}
+
+.puerta-emprender {
+  background: linear-gradient(160deg, rgba(34, 211, 238, 0.14), transparent 55%), var(--bg-surface1)
+}
+
+.puerta-emprender .puerta-etiqueta,
+.puerta-emprender .puerta-ir {
+  color: var(--cyan-accent)
+}
+
+@media (min-width: 1101px) {
+  .puertas {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.2rem
+  }
+
+  .puerta {
+    padding: 1.6rem 1.5rem
+  }
+
+  .puerta-titulo {
+    font-size: 1.45rem
+  }
+}
+
+/* En tableta, las dos primeras arriba y «emprender» a lo ancho, con sus datos en fila */
+@media (min-width: 761px) and (max-width: 1100px) {
+  .puerta-emprender {
+    grid-column: 1 / -1;
+    min-height: 0
+  }
+
+  .puerta-emprender .puerta-datos {
+    grid-template-columns: repeat(3, 1fr)
+  }
+}
+
+.enlace-nombre {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(96, 165, 250, 0.5);
+  text-underline-offset: 0.2em;
+  transition: color var(--transition), text-decoration-color var(--transition)
+}
+
+.enlace-nombre:hover,
+.enlace-nombre:focus-visible {
+  color: var(--cyan-accent);
+  text-decoration-color: currentColor
+}
+
+.frase {
+  display: block;
+  margin-top: 0.9rem
+}
+
+/* En el móvil, la cita entera en una sola línea */
+@media (max-width: 760px) {
+  .frase {
+    line-height: 1.6
+  }
+
+  .frase .frase-verde {
+    display: block;
+    white-space: nowrap;
+    font-size: min(1em, calc((100vw - 3rem) / 21.5))
+  }
+}
+
+/* Con tres puertas son más altas que anchas: las fotos de F10, en cascada para llenar su hueco */
+@media (min-width: 1101px) {
+  .puerta-fotos {
+    min-height: 210px
+  }
+
+  .puerta-fotos img {
+    width: 62%
+  }
+
+  .puerta-fotos img:nth-child(2) {
+    left: 6%;
+    top: auto;
+    bottom: 0
+  }
+
+  .puerta-fotos img:nth-child(3) {
+    top: 20%
+  }
+}
+
+/* Al entrar en «emprender» no asoma la barra de apartados de F10 */
+.parte-emprender .section {
+  scroll-margin-top: calc(var(--alto-barra) - 2px)
 }
