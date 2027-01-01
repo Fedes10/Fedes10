@@ -4,7 +4,7 @@ fedes10.com · Terms of use and privacy · © 2024-2026 Federico Lora
 Only reachable from the «Terms of use» link in the site footer: not in the menu, the sitemap or llms.txt,
 and it carries noindex (D-28 in the CurriculumWeb GUIA). The Spanish version is ../terminos.html.
 -->
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -14,12 +14,19 @@ and it carries noindex (D-28 in the CurriculumWeb GUIA). The Spanish version is 
   <link rel="icon" href="../favicon.ico?v=20261022" sizes="48x48" />
   <link rel="icon" href="../Imagenes/logo-f10-192.png" type="image/png" sizes="192x192" />
   <link rel="alternate" hreflang="es" href="https://fedes10.com/terminos.html" />
-  <link rel="stylesheet" href="../terminos.css?v=20261025" />
+  <script src="../terminos.js?v=20270101"></script>
+  <link rel="stylesheet" href="../terminos.css?v=20270101" />
 </head>
 <body>
   <header class="cabecera">
     <a href="./"><img src="../Imagenes/logo-f10-192.png" alt="" width="38" height="38" />fedes10.com</a>
-    <a class="volver" href="./">Back to the website</a>
+    <div class="acciones">
+      <button class="tema" id="tema" type="button" title="Switch between light and dark theme" aria-label="Switch between light and dark theme">
+        <svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" /><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" /></svg>
+        <svg class="luna" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 14.2A8.8 8.8 0 0 1 9.8 3.5a.6.6 0 0 0-.8-.7 9.7 9.7 0 1 0 12.2 12.2.6.6 0 0 0-.7-.8Z" /></svg>
+      </button>
+      <a class="volver" href="./">Back</a>
+    </div>
   </header>
 
   <main>

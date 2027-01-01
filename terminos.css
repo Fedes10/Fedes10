@@ -18,23 +18,25 @@
   --titulo: #f0f6ff;
   --azul: #60a5fa;
   --borde: rgba(59, 130, 246, 0.25);
+  color-scheme: dark;
 }
 
-@media (prefers-color-scheme: light) {
-  :root {
-    --fondo: #f0f4ff;
-    --caja: #ffffff;
-    --texto: #26365e;
-    --texto-suave: #5a6f99;
-    --titulo: #0f1c3f;
-    --azul: #1d63d4;
-    --borde: rgba(29, 99, 212, 0.18);
-  }
+/* El tema lo pone terminos.js, el mismo que se eligió en la web. Antes mandaba el del móvil: se venía de la web
+   en oscuro y esta página salía en blanco (Fede, 01/01/2027) */
+:root[data-theme="light"] {
+  --fondo: #f0f4ff;
+  --caja: #ffffff;
+  --texto: #26365e;
+  --texto-suave: #5a6f99;
+  --titulo: #0f1c3f;
+  --azul: #1d63d4;
+  --borde: rgba(29, 99, 212, 0.18);
+  color-scheme: light;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; background: var(--fondo); }
 
 body {
   font-family: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -66,6 +68,43 @@ body {
 .cabecera img { width: 38px; height: 38px; border-radius: 10px; }
 
 .volver { color: var(--azul) !important; font-weight: 600 !important; font-size: 0.92rem; }
+
+.acciones { display: flex; align-items: center; gap: 0.9rem; }
+
+/* El interruptor, igual que el de la web */
+.tema {
+  position: relative;
+  width: 58px;
+  height: 28px;
+  flex-shrink: 0;
+  background: var(--fondo);
+  border: 1px solid var(--borde);
+  border-radius: 99px;
+  cursor: pointer;
+}
+
+.tema svg { position: absolute; top: 50%; width: 13px; height: 13px; transform: translateY(-50%); z-index: 2; }
+.tema .sol { left: 7px; color: #f59e0b; }
+.tema .luna { right: 7px; color: #131e80; }
+
+.tema::before {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #3b82f6, #60a5fa);
+  transition: left 0.25s;
+}
+
+[data-theme="dark"] .tema::before { left: 33px; }
+[data-theme="dark"] .tema .sol,
+[data-theme="light"] .tema .luna { opacity: 0.35; }
+.tema:focus-visible { outline: 2px solid var(--azul); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) { .tema::before { transition: none; } }
 
 main {
   max-width: 820px;
