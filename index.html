@@ -166,7 +166,7 @@ SEGURIDAD:
             "itemOffered": {
               "@type": "Service",
               "name": "Apps multiplataforma",
-              "description": "Una app para tu negocio, asociación o evento, en Android, en la web y en Windows con el mismo código (Flutter). También se instala en iPhone como app web, y lleva un panel para que publiques tú.",
+              "description": "Para Android, iPhone, web y Windows, con un panel para gestionarla tú.",
               "provider": {
                 "@id": "https://fedes10.com/#fede"
               },
@@ -187,7 +187,7 @@ SEGURIDAD:
             "itemOffered": {
               "@type": "Service",
               "name": "Webs profesionales",
-              "description": "Webs rápidas, adaptadas al móvil, en uno o varios idiomas y preparadas para Google. Desde una página de presentación hasta un WordPress completo que gestionas tú.",
+              "description": "Rápidas, adaptadas al móvil y preparadas para Google.",
               "provider": {
                 "@id": "https://fedes10.com/#fede"
               },
@@ -208,7 +208,7 @@ SEGURIDAD:
             "itemOffered": {
               "@type": "Service",
               "name": "Servidores y alojamiento",
-              "description": "Tu propio servidor (VPS) con Docker y Cloudflare, sin puertos abiertos, con copias de seguridad cifradas y con tu dominio y tu correo bien configurados.",
+              "description": "Tu propio servidor, con copias cifradas, dominio y correo configurados.",
               "provider": {
                 "@id": "https://fedes10.com/#fede"
               },
@@ -229,7 +229,7 @@ SEGURIDAD:
             "itemOffered": {
               "@type": "Service",
               "name": "Migraciones",
-              "description": "Paso tu web o tu blog (WordPress, Blogger…) a un alojamiento propio sin perder entradas, fotos ni posicionamiento.",
+              "description": "Tu web o blog a un alojamiento propio, sin perder contenido ni posicionamiento.",
               "provider": {
                 "@id": "https://fedes10.com/#fede"
               },
@@ -250,7 +250,7 @@ SEGURIDAD:
             "itemOffered": {
               "@type": "Service",
               "name": "Seguridad y mantenimiento",
-              "description": "Reviso y protejo lo que ya tienes con actualizaciones, cabeceras de seguridad, copias que de verdad se pueden restaurar y avisos si algo se cae.",
+              "description": "Actualizaciones, copias de seguridad y avisos si algo se cae.",
               "provider": {
                 "@id": "https://fedes10.com/#fede"
               },
@@ -271,7 +271,7 @@ SEGURIDAD:
             "itemOffered": {
               "@type": "Service",
               "name": "Soporte técnico",
-              "description": "Ordenadores, redes e incidencias, en persona en Córdoba o en remoto. Instalación, reparación, puesta a punto y asesoramiento.",
+              "description": "Ordenadores, redes e incidencias, en persona o en remoto.",
               "provider": {
                 "@id": "https://fedes10.com/#fede"
               },
@@ -363,7 +363,7 @@ SEGURIDAD:
   <!-- Letras propias (sin pedir nada a Google): Manrope para todo y JetBrains Mono para los detalles -->
   <link rel="preload" href="Fuentes/Manrope-Variable.woff" as="font" type="font/woff" crossorigin />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <link rel="stylesheet" href="estilos.css?v=12e1a17fec" />
+  <link rel="stylesheet" href="estilos.css?v=2850d61a8b" />
 </head>
 
 <body>
@@ -1006,10 +1006,8 @@ SEGURIDAD:
       </div>
 
       <!-- Galería de imágenes de logros -->
-      <details class="plegable plegable-galeria" data-uso="galeria-logros">
-          <summary><i class="fas fa-images" aria-hidden="true"></i> <span data-i18n="gallery-logros">Galería de logros</span></summary>
-          <div class="plegable-dentro">
-
+      <div class="img-slideshow-section reveal-up">
+        <h3 class="slideshow-title"><i class="fas fa-images" aria-hidden="true"></i> <span data-i18n="gallery-logros">Galería de logros</span></h3>
         <div class="img-slideshow">
           <div class="imgss-track" id="trackLogros">
             <img src="Logros/andalucia-skills-collage.webp" alt="Andalucía Skills" class="imgss-slide" loading="lazy">
@@ -1039,8 +1037,7 @@ SEGURIDAD:
           <button type="button" class="imgss-btn imgss-next" data-i18n-attr="aria-label:galeria-siguiente" aria-label="Imagen siguiente"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
           <div class="imgss-dots" id="dotsLogros"></div>
         </div>
-          </div>
-        </details>
+      </div>
       </div>
     </section>
   </div>
@@ -1329,10 +1326,8 @@ SEGURIDAD:
         </details>
 
       <!-- Galería de imágenes de proyectos -->
-      <details class="plegable plegable-galeria" data-uso="galeria-proyectos">
-          <summary><i class="fas fa-images" aria-hidden="true"></i> <span data-i18n="gallery-projects">Galería de proyectos</span></summary>
-          <div class="plegable-dentro">
-
+      <div class="img-slideshow-section reveal-up galeria-proyectos">
+        <h3 class="slideshow-title"><i class="fas fa-images" aria-hidden="true"></i> <span data-i18n="gallery-projects">Galería de proyectos</span></h3>
         <div class="img-slideshow">
           <div class="imgss-track" id="trackProjects">
             <img src="Proyectos/el-regreso.webp" alt="El Regreso" class="imgss-slide" loading="lazy">
@@ -1368,8 +1363,7 @@ SEGURIDAD:
           <button type="button" class="imgss-btn imgss-next" data-i18n-attr="aria-label:galeria-siguiente" aria-label="Imagen siguiente"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
           <div class="imgss-dots" id="dotsProjects"></div>
         </div>
-          </div>
-        </details>
+      </div>
       </div>
     </section>
 
@@ -1380,48 +1374,48 @@ SEGURIDAD:
       <div class="section-header reveal-up">
         <span class="section-label" data-i18n="s04-label">Servicios</span>
         <h2 class="section-title" data-i18n="s04-title">Lo que puedo hacer por ti</h2>
-        <p class="section-intro" data-i18n="serv-intro">Desarrollo de aplicaciones multiplataforma, páginas web y servidores para negocios, asociaciones y particulares, en Córdoba y en remoto. Presupuesto cerrado y por escrito, sin sorpresas.</p>
+        <p class="section-intro" data-i18n="serv-intro">Apps, webs y servidores a medida, en Córdoba y en remoto.</p>
       </div>
 
       <div class="serv-grid">
         <article class="serv-card reveal-up">
           <div class="serv-icono"><i class="fas fa-mobile-screen-button" aria-hidden="true"></i></div>
           <h3 data-i18n="serv1-t">Apps multiplataforma</h3>
-          <p data-i18n="serv1-d">Una app para tu negocio, asociación o evento, en Android, en la web y en Windows con el mismo código (Flutter). También se instala en iPhone como app web, y lleva un panel para que publiques tú.</p>
-          <p class="serv-precio" data-i18n-html="serv1-precio">De 0 € a unos 1.200 €, según el caso</p>
+          <p data-i18n="serv1-d">Para Android, iPhone, web y Windows, con un panel para gestionarla tú.</p>
+          <p class="serv-precio" data-i18n-html="serv1-precio">De 0 € a unos 1.200 €</p>
         </article>
         <article class="serv-card reveal-up delay-1">
           <div class="serv-icono"><i class="fas fa-globe" aria-hidden="true"></i></div>
           <h3 data-i18n="serv2-t">Webs profesionales</h3>
-          <p data-i18n="serv2-d">Webs rápidas, adaptadas al móvil, en uno o varios idiomas y preparadas para Google. Desde una página de presentación hasta un WordPress completo que gestionas tú.</p>
-          <p class="serv-precio" data-i18n-html="serv2-precio">De 0 € a unos 200 € por una web sencilla de hasta 5 páginas</p>
+          <p data-i18n="serv2-d">Rápidas, adaptadas al móvil y preparadas para Google.</p>
+          <p class="serv-precio" data-i18n-html="serv2-precio">De 0 € a unos 200 €, hasta 5 páginas</p>
         </article>
         <article class="serv-card reveal-up delay-2">
           <div class="serv-icono"><i class="fas fa-server" aria-hidden="true"></i></div>
           <h3 data-i18n="serv3-t">Servidores y alojamiento</h3>
-          <p data-i18n="serv3-d">Tu propio servidor (VPS) con Docker y Cloudflare, sin puertos abiertos, con copias de seguridad cifradas y con tu dominio y tu correo bien configurados.</p>
-          <p class="serv-precio" data-i18n-html="serv3-precio">De 0 € a unos 50 € por montarlo y protegerlo. El alquiler del servidor va aparte, desde unos 9 € al mes.</p>
+          <p data-i18n="serv3-d">Tu propio servidor, con copias cifradas, dominio y correo configurados.</p>
+          <p class="serv-precio" data-i18n-html="serv3-precio">De 0 € a unos 50 €, más el alquiler (desde unos 9 € al mes)</p>
         </article>
         <article class="serv-card reveal-up">
           <div class="serv-icono"><i class="fas fa-right-left" aria-hidden="true"></i></div>
           <h3 data-i18n="serv4-t">Migraciones</h3>
-          <p data-i18n="serv4-d">Paso tu web o tu blog (WordPress, Blogger…) a un alojamiento propio sin perder entradas, fotos ni posicionamiento.</p>
-          <p class="serv-precio" data-i18n-html="serv4-precio">De 0 € a unos 100 €, según el caso</p>
+          <p data-i18n="serv4-d">Tu web o blog a un alojamiento propio, sin perder contenido ni posicionamiento.</p>
+          <p class="serv-precio" data-i18n-html="serv4-precio">De 0 € a unos 100 €</p>
         </article>
         <article class="serv-card reveal-up delay-1">
           <div class="serv-icono"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
           <h3 data-i18n="serv5-t">Seguridad y mantenimiento</h3>
-          <p data-i18n="serv5-d">Reviso y protejo lo que ya tienes con actualizaciones, cabeceras de seguridad, copias que de verdad se pueden restaurar y avisos si algo se cae.</p>
-          <p class="serv-precio" data-i18n-html="serv5-precio">De 0 € a unos 20 €, según el caso</p>
+          <p data-i18n="serv5-d">Actualizaciones, copias de seguridad y avisos si algo se cae.</p>
+          <p class="serv-precio" data-i18n-html="serv5-precio">De 0 € a unos 20 €</p>
         </article>
         <article class="serv-card reveal-up delay-2">
           <div class="serv-icono"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i></div>
           <h3 data-i18n="serv6-t">Soporte técnico</h3>
-          <p data-i18n="serv6-d">Ordenadores, redes e incidencias, en persona en Córdoba o en remoto. Instalación, reparación, puesta a punto y asesoramiento.</p>
-          <p class="serv-precio" data-i18n-html="serv6-precio">De 0 € a unos 20 €, según el caso</p>
+          <p data-i18n="serv6-d">Ordenadores, redes e incidencias, en persona o en remoto.</p>
+          <p class="serv-precio" data-i18n-html="serv6-precio">De 0 € a unos 20 €</p>
         </article>
       </div>
-      <p class="serv-nota reveal-up" data-i18n="serv-nota">Son precios aproximados: cada caso es distinto, y unos salen por menos y otros por más. Cada proyecto lleva su presupuesto cerrado y por escrito, con lo que incluye y los plazos, y sin compromiso.</p>
+      <p class="serv-nota reveal-up" data-i18n="serv-nota">Precios aproximados. Cada proyecto lleva su presupuesto cerrado, por escrito y sin compromiso.</p>
 
     </div>
   </section>
@@ -1433,7 +1427,7 @@ SEGURIDAD:
       <div class="section-header reveal-up">
         <span class="section-label" data-i18n="met-label">Por qué conmigo</span>
         <h2 class="section-title" data-i18n="met-title">Lo que no se ve también cuenta</h2>
-        <p class="section-intro" data-i18n="met-intro">Hoy cualquiera vende una app hecha con IA en pocos días. Por fuera puede quedar bien, pero lo que decide si funciona dentro de un año está detrás.</p>
+        <p class="section-intro" data-i18n="met-intro">Hoy cualquiera vende una app hecha con IA en pocos días.</p>
       </div>
 
       <div class="comparativa">
@@ -1686,7 +1680,7 @@ SEGURIDAD:
     <i class="fas fa-chevron-up" aria-hidden="true"></i>
   </button>
 
-  <script src="script.js?v=5ad282eedb"></script>
+  <script src="script.js?v=da969d4204"></script>
 
 </body>
 

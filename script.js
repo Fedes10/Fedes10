@@ -216,7 +216,6 @@ document.addEventListener('DOMContentLoaded', () => {
     copia.alt = '';
     copia.setAttribute('aria-hidden', 'true');
     track.appendChild(copia);
-    const plegada = track.closest('details');
     let actual = 0, pos = 0, temporizador;
 
     fotos.forEach((_, i) => {
@@ -261,7 +260,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function arrancar() {
       clearInterval(temporizador);
-      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) temporizador = setInterval(() => { if (!plegada || plegada.open) ir(actual + 1); }, 4500);
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) temporizador = setInterval(() => ir(actual + 1), 4500);
     }
     function reiniciar() { arrancar(); }
     mover(0, false);
