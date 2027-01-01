@@ -5842,15 +5842,12 @@ body {
   margin-top: 0.35rem
 }
 
-/* El ordinal con su raya debajo: la letra de la web no la trae */
+/* El ordinal: el de la letra de la web sale pequeño y a media altura. Grande y pegado arriba */
 sup.ordinal {
-  font-size: inherit;
-  line-height: inherit;
-  vertical-align: baseline;
-  text-decoration: underline;
-  text-decoration-thickness: 0.06em;
-  text-underline-offset: -0.25em;
-  text-decoration-skip-ink: none
+  font-size: 1.22em;
+  line-height: 0;
+  vertical-align: 0.045em;
+  margin-left: -0.02em
 }
 
 .puerta-emprender {
