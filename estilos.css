@@ -5907,7 +5907,8 @@ sup.ordinal {
 
 .frase {
   display: block;
-  margin-top: 0.9rem
+  margin-top: 0.9rem;
+  text-align: center
 }
 
 /* En el móvil, la cita entera en una sola línea */
