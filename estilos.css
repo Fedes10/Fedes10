@@ -6005,3 +6005,10 @@ html {
     font-size: 7.8vw
   }
 }
+
+/* Si el nombre no cabe en una línea, que se reparta y no deje una palabra sola */
+.tl-company-name {
+  display: inline-block;
+  line-height: 1.45;
+  text-wrap: balance
+}
