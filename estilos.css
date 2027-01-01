@@ -5998,3 +5998,10 @@ html {
     opacity: 0.7
   }
 }
+
+/* El titular, siempre en dos líneas: en los móviles estrechos se partía en tres o cuatro */
+@media (max-width: 405px) {
+  .portada .hero-promesa {
+    font-size: 7.8vw
+  }
+}
